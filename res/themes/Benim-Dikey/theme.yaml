@@ -1,0 +1,305 @@
+# Bu dosya 'Kasa Ekrani' uygulamasi tarafindan yonetilir.
+# Elle de duzenleyebilirsin, ama uygulamada Kaydet'e basinca uzerine yazilir.
+author: Kasa ekrani
+display:
+  DISPLAY_SIZE: 3.5"
+  DISPLAY_ORIENTATION: portrait
+  DISPLAY_RGB_LED: 155, 89, 255
+static_images:
+  BACKGROUND:
+    PATH: background.png
+    X: 0
+    Y: 0
+    WIDTH: 320
+    HEIGHT: 480
+  FOTO:
+    PATH: foto.png
+    X: 10
+    Y: 10
+    WIDTH: 76
+    HEIGHT: 76
+    KAYNAK: foto_kaynak.png
+static_text:
+  KANAL_ADI:
+    TEXT: SEVDELICIOUS <3
+    X: 98
+    Y: 18
+    FONT: racespace/RACESPACEREGULAR-Extended.otf
+    FONT_SIZE: 24
+    FONT_COLOR: 240, 240, 250
+    BACKGROUND_IMAGE: background.png
+    ALIGN: left
+    ANCHOR: lt
+  ETIKET_CPU:
+    TEXT: CPU
+    X: 24
+    Y: 156
+    FONT: roboto/Roboto-Black.ttf
+    FONT_SIZE: 15
+    FONT_COLOR: 155, 89, 255
+    BACKGROUND_IMAGE: background.png
+    ALIGN: left
+    ANCHOR: lt
+  ETIKET_GPU:
+    TEXT: GPU
+    X: 180
+    Y: 156
+    FONT: roboto/Roboto-Black.ttf
+    FONT_SIZE: 15
+    FONT_COLOR: 0, 210, 255
+    BACKGROUND_IMAGE: background.png
+    ALIGN: left
+    ANCHOR: lt
+  ETIKET_RAM:
+    TEXT: RAM
+    X: 24
+    Y: 324
+    FONT: roboto/Roboto-Black.ttf
+    FONT_SIZE: 15
+    FONT_COLOR: 60, 230, 140
+    BACKGROUND_IMAGE: background.png
+    ALIGN: left
+    ANCHOR: lt
+  ETIKET_FPS:
+    TEXT: FPS
+    X: 180
+    Y: 324
+    FONT: roboto/Roboto-Black.ttf
+    FONT_SIZE: 15
+    FONT_COLOR: 255, 70, 140
+    BACKGROUND_IMAGE: background.png
+    ALIGN: left
+    ANCHOR: lt
+  ETIKET_PING:
+    TEXT: PING
+    X: 180
+    Y: 396
+    FONT: roboto/Roboto-Bold.ttf
+    FONT_SIZE: 11
+    FONT_COLOR: 170, 165, 200
+    BACKGROUND_IMAGE: background.png
+    ALIGN: left
+    ANCHOR: lt
+STATS:
+  CPU:
+    PERCENTAGE:
+      INTERVAL: 1
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 24
+        Y: 178
+        WIDTH: 106
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 32
+        FONT_COLOR: 240, 240, 250
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+      GRAPH:
+        SHOW: true
+        X: 24
+        Y: 282
+        WIDTH: 116
+        HEIGHT: 8
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 155, 89, 255
+        BAR_OUTLINE: false
+        BACKGROUND_COLOR: 45, 42, 70
+    TEMPERATURE:
+      INTERVAL: 2
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 24
+        Y: 246
+        WIDTH: 60
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 17
+        FONT_COLOR: 155, 89, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+  GPU:
+    INTERVAL: 1
+    PERCENTAGE:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 180
+        Y: 178
+        WIDTH: 106
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 32
+        FONT_COLOR: 240, 240, 250
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+      GRAPH:
+        SHOW: true
+        X: 180
+        Y: 282
+        WIDTH: 116
+        HEIGHT: 8
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 0, 210, 255
+        BAR_OUTLINE: false
+        BACKGROUND_COLOR: 45, 42, 70
+    TEMPERATURE:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 180
+        Y: 246
+        WIDTH: 60
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 17
+        FONT_COLOR: 0, 210, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+    FPS:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 180
+        Y: 346
+        WIDTH: 106
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 32
+        FONT_COLOR: 240, 240, 250
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+  MEMORY:
+    INTERVAL: 2
+    VIRTUAL:
+      PERCENT_TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 24
+        Y: 346
+        WIDTH: 106
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 32
+        FONT_COLOR: 240, 240, 250
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+      GRAPH:
+        SHOW: true
+        X: 24
+        Y: 450
+        WIDTH: 116
+        HEIGHT: 8
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 60, 230, 140
+        BAR_OUTLINE: false
+        BACKGROUND_COLOR: 45, 42, 70
+      USED:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 24
+        Y: 414
+        WIDTH: 70
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 13
+        FONT_COLOR: 60, 230, 140
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+  PING:
+    INTERVAL: 5
+    TEXT:
+      SHOW: true
+      SHOW_UNIT: true
+      X: 180
+      Y: 414
+      WIDTH: 70
+      FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+      FONT_SIZE: 17
+      FONT_COLOR: 255, 70, 140
+      BACKGROUND_IMAGE: background.png
+      ALIGN: left
+      ANCHOR: lt
+  DATE:
+    INTERVAL: 1
+    HOUR:
+      TEXT:
+        FORMAT: HH:mm
+        SHOW: true
+        SHOW_UNIT: false
+        X: 16
+        Y: 102
+        WIDTH: 100
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 30
+        FONT_COLOR: 240, 240, 250
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+    DAY:
+      TEXT:
+        FORMAT: dd.MM.yyyy
+        SHOW: true
+        SHOW_UNIT: false
+        X: 184
+        Y: 114
+        WIDTH: 120
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 14
+        FONT_COLOR: 170, 165, 200
+        BACKGROUND_IMAGE: background.png
+        ALIGN: right
+        ANCHOR: rt
+KASA_EKRANI:
+  STIL: resim
+  ZEMIN: 12, 12, 22
+  KART: 26, 24, 44
+  KENAR: 60, 50, 100
+  UST_RENK: 155, 89, 255
+  UST_YUKSEKLIK: 96
+  RESIM: arka_kaynak.png
+  KARARTMA: 45
+  KARTLAR:
+  - X: 8
+    Y: 146
+    WIDTH: 148
+    HEIGHT: 160
+    RENK: 155, 89, 255
+    SERIT: true
+  - X: 164
+    Y: 146
+    WIDTH: 148
+    HEIGHT: 160
+    RENK: 0, 210, 255
+    SERIT: true
+  - X: 8
+    Y: 314
+    WIDTH: 148
+    HEIGHT: 160
+    RENK: 60, 230, 140
+    SERIT: true
+  - X: 164
+    Y: 314
+    WIDTH: 148
+    HEIGHT: 160
+    RENK: 255, 70, 140
+    SERIT: true
+  GOCTU: true
+GIZLI:
+  static_text:
+    SLOGAN:
+      TEXT: ' '
+      X: 98
+      Y: 52
+      FONT: roboto/Roboto-Medium.ttf
+      FONT_SIZE: 13
+      FONT_COLOR: 170, 165, 200
+      BACKGROUND_IMAGE: background.png
+      ALIGN: left
+      ANCHOR: lt
+  static_images: {}

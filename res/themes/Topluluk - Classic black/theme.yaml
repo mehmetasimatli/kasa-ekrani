@@ -1,0 +1,255 @@
+# Topluluk temasi: Classic and Classic Black Theme 3.5inch
+# Kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/609
+author: cactuz9
+display:
+  DISPLAY_ORIENTATION: portrait
+  DISPLAY_RGB_LED: 0, 0, 0
+  DISPLAY_SIZE: 3.5"
+static_images:
+  BACKGROUND:
+    PATH: background.png
+    X: 0
+    Y: 0
+    WIDTH: 320
+    HEIGHT: 480
+static_text:
+  TEXT_CPU:
+    TEXT: CPU
+    X: 3
+    Y: 3
+    FONT: topluluk/MorePerfectDOSVGA.ttf
+    FONT_SIZE: 25
+    FONT_COLOR: 204, 204, 204
+    BACKGROUND_IMAGE: background.png
+  TEXT_GPU:
+    TEXT: GPU
+    X: 3
+    Y: 118
+    FONT: topluluk/MorePerfectDOSVGA.ttf
+    FONT_SIZE: 25
+    FONT_COLOR: 204, 204, 204
+    BACKGROUND_IMAGE: background.png
+  TEXT_RAM:
+    TEXT: RAM
+    X: 3
+    Y: 224
+    FONT: topluluk/MorePerfectDOSVGA.ttf
+    FONT_SIZE: 25
+    FONT_COLOR: 204, 204, 204
+    BACKGROUND_IMAGE: background.png
+  TEXT_RAM/:
+    TEXT: /
+    X: 175
+    Y: 226
+    FONT: topluluk/MorePerfectDOSVGA.ttf
+    FONT_SIZE: 25
+    FONT_COLOR: 204, 204, 204
+    BACKGROUND_IMAGE: background.png
+  TEXT_DOWN:
+    TEXT: DOWNLOAD
+    X: 3
+    Y: 284
+    FONT: topluluk/MorePerfectDOSVGA.ttf
+    FONT_SIZE: 25
+    FONT_COLOR: 204, 204, 204
+    BACKGROUND_IMAGE: background.png
+  TEXT_UP:
+    TEXT: UPLOAD
+    X: 3
+    Y: 385
+    FONT: topluluk/MorePerfectDOSVGA.ttf
+    FONT_SIZE: 25
+    FONT_COLOR: 204, 204, 204
+    BACKGROUND_IMAGE: background.png
+STATS:
+  CPU:
+    PERCENTAGE:
+      INTERVAL: 2
+      LINE_GRAPH:
+        SHOW: true
+        X: 3
+        Y: 31
+        WIDTH: 314
+        HEIGHT: 75
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        HISTORY_SIZE: 60
+        AUTOSCALE: false
+        LINE_COLOR: 204, 204, 204
+        AXIS: true
+        AXIS_COLOR: 204, 204, 204
+        BACKGROUND_IMAGE: background.png
+    FREQUENCY:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 110
+        Y: 3
+        FONT: topluluk/MorePerfectDOSVGA.ttf
+        FONT_SIZE: 25
+        FONT_COLOR: 204, 204, 204
+        BACKGROUND_IMAGE: background.png
+    TEMPERATURE:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 238
+        Y: 3
+        FONT: topluluk/MorePerfectDOSVGA.ttf
+        FONT_SIZE: 25
+        FONT_COLOR: 204, 204, 204
+        BACKGROUND_IMAGE: background.png
+  GPU:
+    INTERVAL: 2
+    FREQUENCY:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 111
+        Y: 118
+        FONT: topluluk/MorePerfectDOSVGA.ttf
+        FONT_SIZE: 25
+        FONT_COLOR: 204, 204, 204
+        BACKGROUND_IMAGE: background.png
+    PERCENTAGE:
+      LINE_GRAPH:
+        SHOW: true
+        X: 3
+        Y: 139
+        WIDTH: 314
+        HEIGHT: 75
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        HISTORY_SIZE: 60
+        AUTOSCALE: false
+        LINE_COLOR: 204, 204, 204
+        AXIS: true
+        AXIS_COLOR: 204, 204, 204
+        BACKGROUND_IMAGE: background.png
+    MEMORY:
+      GRAPH:
+        SHOW: false
+        X: 115
+        Y: 215
+        WIDTH: 178
+        HEIGHT: 13
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 204, 204, 204
+        BAR_OUTLINE: false
+        BACKGROUND_COLOR: 0, 0, 0
+    TEMPERATURE:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 238
+        Y: 118
+        FONT: topluluk/MorePerfectDOSVGA.ttf
+        FONT_SIZE: 25
+        FONT_COLOR: 204, 204, 204
+        BACKGROUND_IMAGE: background.png
+  MEMORY:
+    INTERVAL: 10
+    VIRTUAL:
+      GRAPH:
+        SHOW: true
+        X: 3
+        Y: 255
+        WIDTH: 314
+        HEIGHT: 13
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 204, 204, 204
+        BAR_OUTLINE: true
+        BACKGROUND_COLOR: 0, 0, 0
+      TOTAL:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 195
+        Y: 224
+        FONT: topluluk/MorePerfectDOSVGA.ttf
+        FONT_SIZE: 25
+        FONT_COLOR: 204, 204, 204
+        BACKGROUND_IMAGE: background.png
+      USED:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 99
+        Y: 224
+        FONT: topluluk/MorePerfectDOSVGA.ttf
+        FONT_SIZE: 25
+        FONT_COLOR: 204, 204, 204
+        BACKGROUND_IMAGE: background.png
+  NET:
+    INTERVAL: 1
+    ETH:
+      UPLOAD:
+        TEXT:
+          SHOW: true
+          X: 3
+          Y: 419
+          FONT: topluluk/MorePerfectDOSVGA.ttf
+          FONT_SIZE: 25
+          FONT_COLOR: 204, 204, 204
+          BACKGROUND_IMAGE: background.png
+        LINE_GRAPH:
+          SHOW: true
+          X: 150
+          Y: 380
+          WIDTH: 167
+          HEIGHT: 84
+          MIN_VALUE: -1
+          MAX_VALUE: 100000000000
+          HISTORY_SIZE: 60
+          AUTOSCALE: true
+          LINE_COLOR: 204, 204, 204
+          AXIS: true
+          AXIS_COLOR: 204, 204, 204
+          BACKGROUND_IMAGE: background.png
+      DOWNLOADED:
+        TEXT:
+          SHOW: true
+          X: 17
+          Y: 352
+          FONT: topluluk/MorePerfectDOSVGA.ttf
+          FONT_SIZE: 25
+          FONT_COLOR: 204, 204, 204
+          BACKGROUND_IMAGE: background.png
+      DOWNLOAD:
+        TEXT:
+          SHOW: true
+          X: 3
+          Y: 318
+          FONT: topluluk/MorePerfectDOSVGA.ttf
+          FONT_SIZE: 25
+          FONT_COLOR: 204, 204, 204
+          BACKGROUND_IMAGE: background.png
+        LINE_GRAPH:
+          SHOW: true
+          X: 150
+          Y: 284
+          WIDTH: 167
+          HEIGHT: 84
+          MIN_VALUE: -1
+          MAX_VALUE: 100000000000
+          HISTORY_SIZE: 60
+          AUTOSCALE: true
+          LINE_COLOR: 204, 204, 204
+          AXIS: true
+          AXIS_COLOR: 204, 204, 204
+          BACKGROUND_IMAGE: background.png
+      UPLOADED:
+        TEXT:
+          SHOW: true
+          X: 17
+          Y: 453
+          FONT: topluluk/MorePerfectDOSVGA.ttf
+          FONT_SIZE: 25
+          FONT_COLOR: 204, 204, 204
+          BACKGROUND_IMAGE: background.png
+TOPLULUK:
+  baslik: Classic and Classic Black Theme 3.5inch
+  kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/609
+  begeni: 13

@@ -1,0 +1,131 @@
+# Topluluk temasi: Displej 3,5
+# Kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/467
+display:
+  DISPLAY_ORIENTATION: landscape
+  DISPLAY_RGB_LED: 0, 0, 0
+  DISPLAY_SIZE: 3.5"
+static_images:
+  BACKGROUND:
+    PATH: background.png
+    X: 0
+    Y: 0
+    WIDTH: 480
+    HEIGHT: 320
+STATS:
+  CPU:
+    PERCENTAGE:
+      INTERVAL: 1
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 15
+        Y: 102
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 22
+        FONT_COLOR: 0, 255, 0
+        BACKGROUND_COLOR: 0, 0, 0
+      GRAPH:
+        SHOW: true
+        X: 15
+        Y: 80
+        WIDTH: 150
+        HEIGHT: 20
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 0, 255, 0
+        BAR_OUTLINE: true
+        BACKGROUND_COLOR: 0, 0, 0
+    TEMPERATURE:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 15
+        Y: 40
+        FONT: topluluk/Rockwell-Bold.ttf
+        FONT_SIZE: 40
+        FONT_COLOR: 0, 255, 0
+        BACKGROUND_COLOR: 0, 0, 0
+        BACKGROUND_IMAGE: background.png
+  GPU:
+    INTERVAL: 1
+    PERCENTAGE:
+      GRAPH:
+        SHOW: true
+        X: 300
+        Y: 80
+        WIDTH: 150
+        HEIGHT: 20
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 0, 255, 0
+        BAR_OUTLINE: true
+        BACKGROUND_COLOR: 0, 0, 0
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 300
+        Y: 102
+        FONT: topluluk/Rockwell-Bold.ttf
+        FONT_SIZE: 22
+        FONT_COLOR: 0, 255, 0
+        BACKGROUND_COLOR: 0, 0, 0
+    MEMORY:
+      RADIAL:
+        SHOW: true
+        X: 292
+        Y: 251
+        RADIUS: 40
+        WIDTH: 13
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        ANGLE_START: 320
+        ANGLE_END: 320
+        ANGLE_STEPS: 20
+        ANGLE_SEP: 0
+        CLOCKWISE: false
+        BAR_COLOR: 62, 255, 180
+        SHOW_TEXT: true
+        SHOW_UNIT: true
+        FONT: topluluk/Rockwell-Bold.ttf
+        FONT_SIZE: 16
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+    TEMPERATURE:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 300
+        Y: 40
+        FONT: topluluk/Rockwell-Bold.ttf
+        FONT_SIZE: 40
+        FONT_COLOR: 0, 255, 0
+        BACKGROUND_COLOR: 0, 0, 0
+        BACKGROUND_IMAGE: background.png
+  MEMORY:
+    INTERVAL: 5
+    VIRTUAL:
+      RADIAL:
+        SHOW: true
+        X: 182
+        Y: 251
+        RADIUS: 40
+        WIDTH: 13
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        ANGLE_START: 320
+        ANGLE_END: 320
+        ANGLE_STEPS: 20
+        ANGLE_SEP: 0
+        CLOCKWISE: false
+        BAR_COLOR: 62, 255, 180
+        SHOW_TEXT: true
+        SHOW_UNIT: true
+        FONT: topluluk/Rockwell-Bold.ttf
+        FONT_SIZE: 16
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+TOPLULUK:
+  baslik: Displej 3,5
+  kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/467
+  begeni: 2

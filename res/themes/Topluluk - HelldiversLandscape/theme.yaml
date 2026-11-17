@@ -1,0 +1,386 @@
+# Topluluk temasi: 🎮 Helldivers 2 Theme for Turing Smart Screen 3.5" (Landscape)
+# Kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/1080
+author: '@jdcortes-dev'
+display:
+  DISPLAY_ORIENTATION: landscape
+  DISPLAY_RGB_LED: 100, 207, 213
+  DISPLAY_SIZE: 3.5"
+static_images:
+  BACKGROUND:
+    PATH: background.png
+    X: 0
+    Y: 0
+    WIDTH: 480
+    HEIGHT: 320
+static_text:
+  SUPER_CREDITS:
+    TEXT: 3 , 9 9 9
+    X: 270
+    Y: 58
+    FONT: topluluk/zx-gamut-medium-regular.otf
+    FONT_SIZE: 14
+    FONT_COLOR: 255, 255, 255
+    BACKGROUND_IMAGE: background.png
+    ALIGN: left
+    ANCHOR: lt
+  MEDALLS:
+    TEXT: 2 5 0
+    X: 400
+    Y: 58
+    FONT: topluluk/zx-gamut-medium-regular.otf
+    FONT_SIZE: 14
+    FONT_COLOR: 255, 255, 255
+    BACKGROUND_IMAGE: background.png
+    ALIGN: left
+    ANCHOR: lt
+STATS:
+  CPU:
+    PERCENTAGE:
+      INTERVAL: 1
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 350
+        Y: 222
+        FONT: topluluk/zx-gamut-medium-regular.otf
+        FONT_SIZE: 12
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+      GRAPH:
+        SHOW: true
+        X: 310
+        Y: 232
+        WIDTH: 150
+        HEIGHT: 12
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 78, 224, 119
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+      LINE_GRAPH:
+        SHOW: false
+        X: 24
+        Y: 89
+        WIDTH: 80
+        HEIGHT: 60
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        HISTORY_SIZE: 50
+        AUTOSCALE: false
+        LINE_COLOR: 250, 50, 50
+        LINE_WIDTH: 1
+        AXIS: true
+        AXIS_COLOR: 255, 255, 50
+        AXIS_FONT: roboto/Roboto-Black.ttf
+        AXIS_FONT_SIZE: 10
+        BACKGROUND_IMAGE: background.png
+    TEMPERATURE:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 350
+        Y: 262
+        FONT: topluluk/zx-gamut-medium-regular.otf
+        FONT_SIZE: 12
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+      GRAPH:
+        SHOW: true
+        X: 310
+        Y: 276
+        WIDTH: 150
+        HEIGHT: 12
+        MIN_VALUE: 0
+        MAX_VALUE: 120
+        BAR_COLOR: 78, 224, 119
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+    FAN_SPEED:
+      INTERVAL: 5
+      TEXT:
+        SHOW: false
+        SHOW_UNIT: false
+        X: 86
+        Y: 40
+        FONT: roboto-mono/RobotoMono-Bold.ttf
+        FONT_SIZE: 12
+        FONT_COLOR: 250, 128, 45
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+      GRAPH:
+        SHOW: false
+        X: 22
+        Y: 35
+        WIDTH: 192
+        HEIGHT: 7
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 250, 128, 45
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+  MEMORY:
+    INTERVAL: 5
+    VIRTUAL:
+      GRAPH:
+        SHOW: true
+        X: 50
+        Y: 217
+        WIDTH: 100
+        HEIGHT: 12
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 78, 224, 119
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+      TOTAL:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 100
+        Y: 204
+        FONT: topluluk/zx-gamut-medium-regular.otf
+        FONT_SIZE: 12
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+      USED:
+        SHOW: false
+        SHOW_UNIT: false
+        X: 350
+        Y: 295
+        FONT: topluluk/zx-gamut-medium-regular.otf
+        FONT_SIZE: 12
+        FONT_COLOR: 250, 128, 45
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+      FREE:
+        SHOW: false
+        SHOW_UNIT: false
+        X: 164
+        Y: 292
+        FONT: topluluk/zx-gamut-medium-regular.otf
+        FONT_SIZE: 12
+        FONT_COLOR: 250, 128, 45
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+      PERCENT_TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 50
+        Y: 204
+        FONT: topluluk/zx-gamut-medium-regular.otf
+        FONT_SIZE: 12
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+  DISK:
+    INTERVAL: 10
+    USED:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 105
+        Y: 143
+        FONT: topluluk/zx-gamut-medium-regular.otf
+        FONT_SIZE: 12
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+      GRAPH:
+        SHOW: true
+        X: 50
+        Y: 158
+        WIDTH: 100
+        HEIGHT: 12
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 78, 224, 119
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+      PERCENT_TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 55
+        Y: 143
+        FONT: topluluk/zx-gamut-medium-regular.otf
+        FONT_SIZE: 12
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+    TOTAL:
+      TEXT:
+        SHOW: false
+        SHOW_UNIT: false
+        X: 100
+        Y: 150
+        FONT: topluluk/zx-gamut-medium-regular.otf
+        FONT_SIZE: 12
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+    FREE:
+      TEXT:
+        SHOW: false
+        SHOW_UNIT: false
+        X: 150
+        Y: 145
+        FONT: topluluk/zx-gamut-medium-regular.otf
+        FONT_SIZE: 12
+        FONT_COLOR: 250, 128, 45
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+  NET:
+    INTERVAL: 1
+    WLO:
+      DOWNLOAD:
+        LINE_GRAPH:
+          SHOW: true
+          X: 281
+          Y: 140
+          WIDTH: 82
+          HEIGHT: 66
+          MIN_VALUE: 0
+          MAX_VALUE: 65000
+          HISTORY_SIZE: 50
+          AUTOSCALE: true
+          LINE_COLOR: 250, 50, 50
+          LINE_WIDTH: 1
+          AXIS: true
+          AXIS_COLOR: 255, 255, 50
+          AXIS_FONT: topluluk/zx-gamut-medium-regular.otf
+          AXIS_FONT_SIZE: 10
+          BACKGROUND_IMAGE: background.png
+        TEXT:
+          SHOW: true
+          X: 305
+          Y: 128
+          HEIGHT: 12
+          FONT: topluluk/zx-gamut-medium-regular.otf
+          FONT_SIZE: 10
+          FONT_COLOR: 255, 255, 255
+          BACKGROUND_IMAGE: background.png
+          ALIGN: left
+          ANCHOR: lt
+      UPLOAD:
+        LINE_GRAPH:
+          SHOW: true
+          X: 380
+          Y: 140
+          WIDTH: 82
+          HEIGHT: 66
+          MIN_VALUE: 0
+          MAX_VALUE: 20000
+          HISTORY_SIZE: 50
+          AUTOSCALE: true
+          LINE_COLOR: 250, 50, 50
+          LINE_WIDTH: 1
+          AXIS: true
+          AXIS_COLOR: 255, 255, 50
+          AXIS_FONT: topluluk/zx-gamut-medium-regular.otf
+          AXIS_FONT_SIZE: 10
+          BACKGROUND_IMAGE: background.png
+        TEXT:
+          SHOW: true
+          X: 405
+          Y: 128
+          HEIGHT: 12
+          FONT: topluluk/zx-gamut-medium-regular.otf
+          FONT_SIZE: 10
+          FONT_COLOR: 255, 255, 255
+          BACKGROUND_IMAGE: background.png
+          ALIGN: left
+          ANCHOR: lt
+  DATE:
+    INTERVAL: 1
+    DAY:
+      TEXT:
+        FORMAT: medium
+        SHOW: true
+        X: 54
+        Y: 55
+        FONT: topluluk/zx-gamut-medium-regular.otf
+        FONT_SIZE: 13
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        WIDTH: 78
+        ANCHOR: lt
+    HOUR:
+      TEXT:
+        FORMAT: HH:mm:ss zzz
+        SHOW: true
+        X: 54
+        Y: 70
+        FONT: topluluk/zx-gamut-medium-regular.otf
+        FONT_SIZE: 13
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        WIDTH: 92
+        ANCHOR: lt
+  GPU:
+    INTERVAL: 1
+    GPU_MODEL:
+      TEXT:
+        SHOW: true
+        TEXT: GEFORCE RTX 5060
+        X: 80
+        Y: 250
+        FONT: topluluk/zx-gamut-medium-regular.otf
+        FONT_SIZE: 10
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+    PERCENTAGE:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 70
+        Y: 265
+        FONT: topluluk/zx-gamut-medium-regular.otf
+        FONT_SIZE: 12
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+      GRAPH:
+        SHOW: true
+        X: 50
+        Y: 276
+        WIDTH: 100
+        HEIGHT: 12
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 78, 224, 119
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+    TEMPERATURE:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 110
+        Y: 264
+        FONT: topluluk/zx-gamut-medium-regular.otf
+        FONT_SIZE: 12
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+TOPLULUK:
+  baslik: 🎮 Helldivers 2 Theme for Turing Smart Screen 3.5" (Landscape)
+  kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/1080
+  begeni: 1

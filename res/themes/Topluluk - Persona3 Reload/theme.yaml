@@ -1,0 +1,258 @@
+# Topluluk temasi: Persona 3 Reload Line Graph Theme (Landscape) [3.5"]
+# Kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/759
+author: '@AlexTheLugi'
+display:
+  DISPLAY_ORIENTATION: landscape
+  DISPLAY_RGB_LED: 255, 255, 255
+  DISPLAY_SIZE: 3.5"
+static_images:
+  BACKGROUND:
+    PATH: background.png
+    X: 0
+    Y: 0
+    WIDTH: 480
+    HEIGHT: 320
+static_text:
+  CPU_LABEL:
+    TEXT: CPU
+    X: 130
+    Y: 168
+    FONT: roboto-mono/RobotoMono-BoldItalic.ttf
+    FONT_SIZE: 20
+    FONT_COLOR: 255, 255, 255
+    BACKGROUND_IMAGE: background.png
+  GPU_LABEL:
+    TEXT: GPU
+    X: 340
+    Y: 168
+    FONT: roboto-mono/RobotoMono-BoldItalic.ttf
+    FONT_SIZE: 20
+    FONT_COLOR: 255, 255, 255
+    BACKGROUND_IMAGE: background.png
+  RAM_LABEL:
+    TEXT: RAM
+    X: 130
+    Y: 265
+    FONT: roboto-mono/RobotoMono-BoldItalic.ttf
+    FONT_SIZE: 20
+    FONT_COLOR: 255, 255, 255
+    BACKGROUND_IMAGE: background.png
+  VRAM_LABEL:
+    TEXT: VRAM
+    X: 340
+    Y: 265
+    FONT: roboto-mono/RobotoMono-BoldItalic.ttf
+    FONT_SIZE: 20
+    FONT_COLOR: 255, 255, 255
+    BACKGROUND_IMAGE: background.png
+  CPU_TEMP_LABEL:
+    TEXT: CPU TEMP
+    X: 125
+    Y: 215
+    FONT: roboto-mono/RobotoMono-BoldItalic.ttf
+    FONT_SIZE: 20
+    FONT_COLOR: 255, 255, 255
+    BACKGROUND_IMAGE: background.png
+  GPU_TEMP_LABEL:
+    TEXT: GPU TEMP
+    X: 335
+    Y: 215
+    FONT: roboto-mono/RobotoMono-BoldItalic.ttf
+    FONT_SIZE: 20
+    FONT_COLOR: 255, 255, 255
+    BACKGROUND_IMAGE: background.png
+STATS:
+  CPU:
+    PERCENTAGE:
+      INTERVAL: 2
+      LINE_GRAPH:
+        SHOW: true
+        X: 40
+        Y: 155
+        WIDTH: 80
+        HEIGHT: 45
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        HISTORY_SIZE: 50
+        AUTOSCALE: false
+        LINE_COLOR: 255, 180, 50
+        LINE_WIDTH: 3
+        AXIS: false
+        AXIS_COLOR: 170, 170, 170
+        BACKGROUND_IMAGE: background.png
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 170
+        Y: 168
+        FONT: roboto-mono/RobotoMono-Bold.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+    TEMPERATURE:
+      INTERVAL: 2
+      LINE_GRAPH:
+        SHOW: true
+        X: 40
+        Y: 207
+        WIDTH: 80
+        HEIGHT: 45
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        HISTORY_SIZE: 50
+        AUTOSCALE: true
+        LINE_COLOR: 220, 70, 40
+        LINE_WIDTH: 3
+        AXIS: false
+        AXIS_COLOR: 255, 135, 0
+        BACKGROUND_IMAGE: background.png
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 137
+        Y: 234
+        FONT: roboto-mono/RobotoMono-Bold.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+  GPU:
+    INTERVAL: 2
+    PERCENTAGE:
+      LINE_GRAPH:
+        SHOW: true
+        X: 249
+        Y: 155
+        WIDTH: 80
+        HEIGHT: 45
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        HISTORY_SIZE: 50
+        AUTOSCALE: false
+        LINE_COLOR: 100, 255, 100
+        LINE_WIDTH: 3
+        AXIS: false
+        AXIS_COLOR: 170, 170, 170
+        BACKGROUND_IMAGE: background.png
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 380
+        Y: 168
+        FONT: roboto-mono/RobotoMono-Bold.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+    TEMPERATURE:
+      INTERVAL: 2
+      LINE_GRAPH:
+        SHOW: true
+        X: 249
+        Y: 207
+        WIDTH: 80
+        HEIGHT: 45
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        HISTORY_SIZE: 50
+        AUTOSCALE: true
+        LINE_COLOR: 100, 160, 220
+        LINE_WIDTH: 3
+        AXIS: false
+        AXIS_COLOR: 255, 135, 0
+        BACKGROUND_IMAGE: background.png
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 347
+        Y: 234
+        FONT: roboto-mono/RobotoMono-Bold.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+    MEMORY_PERCENT:
+      INTERVAL: 2
+      LINE_GRAPH:
+        SHOW: true
+        X: 249
+        Y: 259
+        WIDTH: 80
+        HEIGHT: 45
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        HISTORY_SIZE: 50
+        AUTOSCALE: false
+        LINE_COLOR: 180, 130, 255
+        LINE_WIDTH: 3
+        AXIS: false
+        AXIS_COLOR: 170, 170, 170
+        BACKGROUND_IMAGE: background.png
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 355
+        Y: 283
+        FONT: roboto-mono/RobotoMono-Bold.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+  MEMORY:
+    INTERVAL: 2
+    VIRTUAL:
+      LINE_GRAPH:
+        SHOW: true
+        X: 40
+        Y: 259
+        WIDTH: 80
+        HEIGHT: 45
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        HISTORY_SIZE: 50
+        AUTOSCALE: false
+        LINE_COLOR: 255, 100, 180
+        LINE_WIDTH: 3
+        AXIS: false
+        AXIS_COLOR: 170, 170, 170
+        BACKGROUND_IMAGE: background.png
+      USED:
+        SHOW: false
+        SHOW_UNIT: true
+        X: 156
+        Y: 270
+        FONT: roboto-mono/RobotoMono-Bold.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 175, 175, 175
+        BACKGROUND_IMAGE: background.png
+      PERCENT_TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 140
+        Y: 283
+        FONT: roboto-mono/RobotoMono-Bold.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+  DATE:
+    INTERVAL: 2
+    DAY:
+      TEXT:
+        FORMAT: medium
+        SHOW: true
+        X: 32
+        Y: 17
+        FONT: roboto-mono/RobotoMono-Bold.ttf
+        FONT_SIZE: 16
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+    HOUR:
+      TEXT:
+        FORMAT: short
+        SHOW: true
+        X: 32
+        Y: 35
+        FONT: roboto-mono/RobotoMono-Bold.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+TOPLULUK:
+  baslik: Persona 3 Reload Line Graph Theme (Landscape) [3.5"]
+  kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/759
+  begeni: 1

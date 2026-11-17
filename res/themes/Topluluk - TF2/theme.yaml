@@ -1,0 +1,186 @@
+# Topluluk temasi: My 3.5" Theme collection
+# Kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/417
+author: '@gonztok'
+display:
+  DISPLAY_ORIENTATION: landscape
+  DISPLAY_SIZE: 3.5"
+static_images:
+  BACKGROUND:
+    PATH: background.png
+    X: 0
+    Y: 0
+    WIDTH: 480
+    HEIGHT: 320
+static_text:
+  LABEL_CPU:
+    TEXT: '@'
+    X: 130
+    Y: 66
+    FONT: topluluk/ryzen.ttf
+    FONT_SIZE: 12
+    FONT_COLOR: 210, 83, 12
+    BACKGROUND_IMAGE: background.png
+  LABEL_CPUTEMP:
+    TEXT: TEMPERATURE
+    X: 360
+    Y: 12
+    FONT: topluluk/ryzen.ttf
+    FONT_SIZE: 8
+    FONT_COLOR: 210, 83, 12
+    BACKGROUND_IMAGE: background.png
+  LABEL_CPUTEMPUNIT:
+    TEXT: °C
+    X: 428
+    Y: 31
+    FONT: topluluk/spyagency.ttf
+    FONT_SIZE: 36
+    FONT_COLOR: 210, 83, 12
+    BACKGROUND_IMAGE: background.png
+    BACKGROUND_COLOR: 184, 41, 16
+  LABEL_GPUTEMPUNIT:
+    TEXT: °C
+    X: 428
+    Y: 237
+    FONT: topluluk/spyagency.ttf
+    FONT_SIZE: 36
+    FONT_COLOR: 210, 83, 12
+    BACKGROUND_IMAGE: background.png
+    BACKGROUND_COLOR: 184, 41, 16
+STATS:
+  CPU:
+    PERCENTAGE:
+      INTERVAL: 1
+      GRAPH:
+        SHOW: true
+        X: 265
+        Y: 67
+        WIDTH: 200
+        HEIGHT: 12
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 210, 83, 12
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+        BACKGROUND_COLOR: 0, 255, 0
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 335
+        Y: 67
+        FONT: topluluk/ryzen.ttf
+        FONT_SIZE: 12
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+    FREQUENCY:
+      INTERVAL: 1
+      TEXT:
+        SHOW: true
+        X: 150
+        Y: 67
+        FONT: topluluk/ryzen.ttf
+        FONT_SIZE: 12
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+        BACKGROUND_COLOR: 184, 41, 16
+    TEMPERATURE:
+      INTERVAL: 1
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 350
+        Y: 32
+        FONT: topluluk/ryzen.ttf
+        FONT_SIZE: 23
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+        BACKGROUND_COLOR: 184, 41, 16
+  GPU:
+    INTERVAL: 1
+    PERCENTAGE:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 390
+        Y: 274
+        FONT: topluluk/ryzen.ttf
+        FONT_SIZE: 10
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+      GRAPH:
+        SHOW: true
+        X: 396
+        Y: 274
+        WIDTH: 74
+        HEIGHT: 10
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 210, 83, 12
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+    MEMORY:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 390
+        Y: 296
+        FONT: topluluk/ryzen.ttf
+        FONT_SIZE: 10
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+      GRAPH:
+        SHOW: true
+        X: 396
+        Y: 296
+        WIDTH: 74
+        HEIGHT: 10
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 210, 83, 12
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+    TEMPERATURE:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 350
+        Y: 238
+        FONT: topluluk/ryzen.ttf
+        FONT_SIZE: 23
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+    FPS:
+      TEXT:
+        SHOW: false
+        SHOW_UNIT: false
+        X: 250
+        Y: 255
+        FONT: topluluk/ryzen.ttf
+        FONT_SIZE: 48
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+  DATE:
+    INTERVAL: 1
+    HOUR:
+      TEXT:
+        FORMAT: short
+        SHOW: true
+        X: 150
+        Y: 30
+        FONT: topluluk/ryzen.ttf
+        FONT_SIZE: 30
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+    DAY:
+      TEXT:
+        FORMAT: medium
+        SHOW: true
+        X: 155
+        Y: 10
+        FONT: topluluk/ryzen.ttf
+        FONT_SIZE: 14
+        FONT_COLOR: 210, 83, 12
+        BACKGROUND_IMAGE: background.png
+TOPLULUK:
+  baslik: My 3.5" Theme collection
+  kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/417
+  begeni: 2

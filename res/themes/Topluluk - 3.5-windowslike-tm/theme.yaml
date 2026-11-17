@@ -1,0 +1,213 @@
+# Topluluk temasi: Windowslike TM [3.5 inch] [portrait]
+# Kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/584
+author: '@seythegamer'
+display:
+  DISPLAY_ORIENTATION: portrait
+  DISPLAY_RGB_LED: 0, 0, 0
+  DISPLAY_SIZE: 3.5"
+static_images:
+  BACKGROUND:
+    PATH: background_manager.png
+    X: 0
+    Y: 0
+    WIDTH: 320
+    HEIGHT: 480
+STATS:
+  CPU:
+    PERCENTAGE:
+      INTERVAL: 4
+      LINE_GRAPH:
+        SHOW: true
+        X: 30
+        Y: 88
+        WIDTH: 115
+        HEIGHT: 53
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        HISTORY_SIZE: 50
+        AUTOSCALE: true
+        LINE_COLOR: 61, 184, 225
+        LINE_WIDTH: 40
+        AXIS: false
+        AXIS_COLOR: 170, 170, 170
+        BACKGROUND_IMAGE: background_manager.png
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 215
+        Y: 120
+        FONT: roboto-mono/RobotoMono-Regular.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 175, 175, 175
+        BACKGROUND_IMAGE: background_manager.png
+    TEMPERATURE:
+      INTERVAL: 4
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 145
+        Y: 120
+        FONT: roboto-mono/RobotoMono-Regular.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 175, 175, 175
+        BACKGROUND_IMAGE: background_manager.png
+  GPU:
+    INTERVAL: 4
+    PERCENTAGE:
+      LINE_GRAPH:
+        SHOW: true
+        X: 30
+        Y: 163
+        WIDTH: 115
+        HEIGHT: 53
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        HISTORY_SIZE: 50
+        AUTOSCALE: false
+        LINE_COLOR: 130, 50, 160
+        LINE_WIDTH: 40
+        AXIS: false
+        AXIS_COLOR: 170, 170, 170
+        BACKGROUND_IMAGE: background_manager.png
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 215
+        Y: 195
+        FONT: roboto-mono/RobotoMono-Regular.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 175, 175, 175
+        BACKGROUND_IMAGE: background_manager.png
+    TEMPERATURE:
+      INTERVAL: 4
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 145
+        Y: 195
+        FONT: roboto-mono/RobotoMono-Regular.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 175, 175, 175
+        BACKGROUND_IMAGE: background_manager.png
+  MEMORY:
+    INTERVAL: 4
+    VIRTUAL:
+      LINE_GRAPH:
+        SHOW: true
+        X: 30
+        Y: 235
+        WIDTH: 115
+        HEIGHT: 53
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        HISTORY_SIZE: 50
+        AUTOSCALE: false
+        LINE_COLOR: 90, 90, 160
+        LINE_WIDTH: 40
+        AXIS: false
+        AXIS_COLOR: 170, 170, 170
+        BACKGROUND_IMAGE: background_manager.png
+      USED:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 156
+        Y: 270
+        FONT: roboto-mono/RobotoMono-Regular.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 175, 175, 175
+        BACKGROUND_IMAGE: background_manager.png
+      PERCENT_TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 250
+        Y: 270
+        FONT: roboto-mono/RobotoMono-Regular.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 175, 175, 175
+        BACKGROUND_IMAGE: background_manager.png
+  NET:
+    INTERVAL: 3
+    WLO:
+      UPLOAD:
+        LINE_GRAPH:
+          SHOW: true
+          X: 30
+          Y: 342
+          WIDTH: 115
+          HEIGHT: 23
+          MIN_VALUE: 0
+          MAX_VALUE: 9000000
+          HISTORY_SIZE: 50
+          AUTOSCALE: false
+          LINE_COLOR: 250, 30, 0
+          LINE_WIDTH: 40
+          AXIS: false
+          AXIS_COLOR: 250, 30, 0
+          BACKGROUND_IMAGE: background_manager.png
+        TEXT:
+          SHOW: true
+          SHOW_UNIT: true
+          X: 156
+          Y: 356
+          FONT: roboto-mono/RobotoMono-Regular.ttf
+          FONT_SIZE: 15
+          FONT_COLOR: 175, 175, 175
+          BACKGROUND_IMAGE: background_manager.png
+          ALIGN: center
+          ANCHOR: ms
+      DOWNLOAD:
+        LINE_GRAPH:
+          SHOW: true
+          X: 30
+          Y: 315
+          WIDTH: 115
+          HEIGHT: 22
+          MIN_VALUE: 0
+          MAX_VALUE: 90000000
+          HISTORY_SIZE: 50
+          AUTOSCALE: false
+          LINE_COLOR: 0, 200, 0
+          LINE_WIDTH: 40
+          AXIS: false
+          AXIS_COLOR: 170, 170, 170
+          BACKGROUND_IMAGE: background_manager.png
+        TEXT:
+          SHOW: true
+          SHOW_UNIT: true
+          X: 156
+          Y: 340
+          FONT: roboto-mono/RobotoMono-Regular.ttf
+          FONT_SIZE: 15
+          FONT_COLOR: 175, 175, 175
+          BACKGROUND_IMAGE: background_manager.png
+          ALIGN: center
+          ANCHOR: ms
+  DISK:
+    INTERVAL: 600
+    USED:
+      GRAPH:
+        SHOW: true
+        X: 30
+        Y: 389
+        WIDTH: 117
+        HEIGHT: 51
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 130, 130, 130
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background_manager.png
+      PERCENT_TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 146
+        Y: 420
+        FONT: roboto-mono/RobotoMono-Regular.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 175, 175, 175
+        BACKGROUND_IMAGE: background_manager.png
+        ALIGN: center
+        ANCHOR: ms
+TOPLULUK:
+  baslik: Windowslike TM [3.5 inch] [portrait]
+  kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/584
+  begeni: 7

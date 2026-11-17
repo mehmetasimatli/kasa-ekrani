@@ -1,0 +1,416 @@
+# Topluluk temasi: 3.5 CyberArasaka Theme [RED and Yellow][Portrait and Landscape]
+# Kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/747
+author: '@ds0tr0'
+display:
+  DISPLAY_SIZE: 3.5"
+  DISPLAY_ORIENTATION: portrait
+  DISPLAY_RGB_LED: 255, 255, 255
+static_images:
+  BACKGROUND:
+    PATH: background.png
+    X: 0
+    Y: 0
+    WIDTH: 320
+    HEIGHT: 480
+static_text:
+  TEXT_CPU:
+    TEXT: RYZEN
+    X: 14
+    Y: 121
+    WIDTH: 156
+    HEIGHT: 16
+    FONT: geforce/GeForce-Bold.ttf
+    FONT_SIZE: 15
+    FONT_COLOR: 255, 255, 255
+    BACKGROUND_IMAGE: background.png
+    ALIGN: center
+    ANCHOR: mm
+  TEXT_CPU2:
+    TEXT: 5800 X3D
+    X: 14
+    Y: 137
+    WIDTH: 155
+    HEIGHT: 16
+    FONT: geforce/GeForce-Bold.ttf
+    FONT_SIZE: 15
+    FONT_COLOR: 255, 255, 255
+    BACKGROUND_IMAGE: background.png
+    ALIGN: center
+    ANCHOR: mm
+  TEXT_GPU:
+    TEXT: RADEON
+    X: 14
+    Y: 239
+    WIDTH: 156
+    HEIGHT: 16
+    FONT: geforce/GeForce-Bold.ttf
+    FONT_SIZE: 15
+    FONT_COLOR: 255, 255, 255
+    BACKGROUND_IMAGE: background.png
+    ALIGN: center
+    ANCHOR: mm
+  TEXT_GPU2:
+    TEXT: 9070 XT
+    X: 14
+    Y: 255
+    WIDTH: 155
+    HEIGHT: 16
+    FONT: geforce/GeForce-Bold.ttf
+    FONT_SIZE: 15
+    FONT_COLOR: 255, 255, 255
+    BACKGROUND_IMAGE: background.png
+    ALIGN: center
+    ANCHOR: mm
+  TEXT_RAM:
+    TEXT: KINGSTON
+    X: 14
+    Y: 354
+    WIDTH: 156
+    HEIGHT: 16
+    FONT: geforce/GeForce-Bold.ttf
+    FONT_SIZE: 15
+    FONT_COLOR: 255, 255, 255
+    BACKGROUND_IMAGE: background.png
+    ALIGN: center
+    ANCHOR: mm
+  TEXT_RAM2:
+    TEXT: HYPERX
+    X: 14
+    Y: 370
+    WIDTH: 155
+    HEIGHT: 16
+    FONT: geforce/GeForce-Bold.ttf
+    FONT_SIZE: 15
+    FONT_COLOR: 255, 255, 255
+    BACKGROUND_IMAGE: background.png
+    ALIGN: center
+    ANCHOR: mm
+STATS:
+  CPU:
+    PERCENTAGE:
+      INTERVAL: 1
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 35
+        Y: 80
+        WIDTH: 85
+        HEIGHT: 38
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 42
+        FONT_COLOR: 0, 228, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: rt
+      GRAPH:
+        SHOW: true
+        X: 175
+        Y: 143
+        WIDTH: 135
+        HEIGHT: 15
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 0, 228, 255
+        BAR_OUTLINE: true
+        BACKGROUND_IMAGE: background.png
+    FREQUENCY:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 205
+        Y: 108
+        WIDTH: 105
+        HEIGHT: 25
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+    TEMPERATURE:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 200
+        Y: 70
+        WIDTH: 105
+        HEIGHT: 25
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+  GPU:
+    INTERVAL: 1
+    MEMORY_PERCENT:
+      GRAPH:
+        SHOW: false
+        X: 175
+        Y: 256
+        WIDTH: 135
+        HEIGHT: 15
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 2, 216, 243
+        BAR_OUTLINE: true
+        BACKGROUND_IMAGE: background.png
+    PERCENTAGE:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 35
+        Y: 199
+        WIDTH: 85
+        HEIGHT: 38
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 42
+        FONT_COLOR: 2, 216, 243
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: rt
+    TEMPERATURE:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 200
+        Y: 187
+        WIDTH: 105
+        HEIGHT: 25
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+    FREQUENCY:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 205
+        Y: 220
+        WIDTH: 105
+        HEIGHT: 25
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+    MEMORY_TOTAL:
+      TEXT:
+        SHOW: false
+        SHOW_UNIT: true
+        X: 248
+        Y: 273
+        WIDTH: 62
+        HEIGHT: 25
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 2, 216, 243
+        BACKGROUND_IMAGE: background.png
+        ALIGN: right
+        ANCHOR: rt
+    MEMORY_USED:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 205
+        Y: 257
+        WIDTH: 100
+        HEIGHT: 25
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 256, 256, 256
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+  MEMORY:
+    INTERVAL: 5
+    VIRTUAL:
+      GRAPH:
+        SHOW: true
+        X: 175
+        Y: 377
+        WIDTH: 135
+        HEIGHT: 15
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 2, 216, 243
+        BAR_OUTLINE: true
+        BACKGROUND_IMAGE: background.png
+      USED:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 205
+        Y: 309
+        WIDTH: 105
+        HEIGHT: 25
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+      FREE:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 205
+        Y: 347
+        WIDTH: 105
+        HEIGHT: 25
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+      PERCENT_TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 35
+        Y: 314
+        WIDTH: 85
+        HEIGHT: 38
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 42
+        FONT_COLOR: 2, 216, 243
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: rt
+  DISK:
+    INTERVAL: 10
+    USED:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 35
+        Y: 434
+        WIDTH: 47
+        HEIGHT: 14
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 14
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+      PERCENT_TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 35
+        Y: 409
+        WIDTH: 75
+        HEIGHT: 20
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 25
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+    TOTAL:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 82
+        Y: 434
+        WIDTH: 65
+        HEIGHT: 14
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 14
+        FONT_COLOR: 2, 216, 243
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+  NET:
+    INTERVAL: 1
+    WLO:
+      UPLOAD:
+        TEXT:
+          SHOW: true
+          X: 210
+          Y: 430
+          WIDTH: 95
+          HEIGHT: 14
+          FONT: generale-mono/GeneraleMonoA.ttf
+          FONT_SIZE: 14
+          FONT_COLOR: 255, 255, 255
+          BACKGROUND_IMAGE: background.png
+          ALIGN: left
+          ANCHOR: lt
+      DOWNLOAD:
+        TEXT:
+          SHOW: true
+          X: 210
+          Y: 409
+          WIDTH: 95
+          HEIGHT: 16
+          FONT: generale-mono/GeneraleMonoA.ttf
+          FONT_SIZE: 14
+          FONT_COLOR: 255, 255, 255
+          BACKGROUND_IMAGE: background.png
+          ALIGN: left
+          ANCHOR: lt
+  WEATHER:
+    INTERVAL: 600
+    TEMPERATURE:
+      TEXT:
+        SHOW: true
+        X: 207
+        Y: 25
+        WIDTH: 80
+        HEIGHT: 18
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 18
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: right
+        ANCHOR: rt
+    WEATHER_DESCRIPTION:
+      TEXT:
+        SHOW: true
+        X: 97
+        Y: 7
+        WIDTH: 190
+        HEIGHT: 16
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 16
+        FONT_COLOR: 2, 216, 243
+        BACKGROUND_IMAGE: background.png
+        ALIGN: right
+        ANCHOR: rt
+  DATE:
+    INTERVAL: 1
+    DAY:
+      TEXT:
+        FORMAT: short
+        SHOW: true
+        X: 34
+        Y: 25
+        WIDTH: 100
+        HEIGHT: 18
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 18
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+    HOUR:
+      TEXT:
+        FORMAT: short
+        SHOW: true
+        X: 34
+        Y: 7
+        WIDTH: 60
+        HEIGHT: 16
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 16
+        FONT_COLOR: 243, 230, 0
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+TOPLULUK:
+  baslik: 3.5 CyberArasaka Theme [RED and Yellow][Portrait and Landscape]
+  kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/747
+  begeni: 9

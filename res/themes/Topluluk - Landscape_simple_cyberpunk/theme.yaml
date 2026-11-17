@@ -1,0 +1,156 @@
+# Topluluk temasi: Simple Cyberpunk 2077 theme + FPS meter
+# Kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/367
+display:
+  DISPLAY_ORIENTATION: landscape
+  DISPLAY_RGB_LED: 255, 255, 0
+  DISPLAY_SIZE: 3.5"
+static_images:
+  BACKGROUND:
+    PATH: background.png
+    X: 0
+    Y: 0
+    WIDTH: 480
+    HEIGHT: 320
+static_text:
+  CPU_MODEL:
+    TEXT: CPU
+    X: 70
+    Y: 50
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 20
+    FONT_COLOR: 255, 239, 8
+    BACKGROUND_IMAGE: background.png
+  CPU_TEMP:
+    TEXT: CPU Temp
+    X: 190
+    Y: 50
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 20
+    FONT_COLOR: 255, 239, 8
+    BACKGROUND_IMAGE: background.png
+  CPU_FREQ:
+    TEXT: Frequency
+    X: 330
+    Y: 50
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 20
+    FONT_COLOR: 255, 239, 8
+    BACKGROUND_IMAGE: background.png
+  GPU_MODEL:
+    TEXT: GPU
+    X: 70
+    Y: 190
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 20
+    FONT_COLOR: 255, 239, 8
+    BACKGROUND_IMAGE: background.png
+  GPU_TEMP:
+    TEXT: gpu Temp
+    X: 190
+    Y: 190
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 20
+    FONT_COLOR: 255, 239, 8
+    BACKGROUND_IMAGE: background.png
+  FPS:
+    TEXT: FPS
+    X: 360
+    Y: 190
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 20
+    FONT_COLOR: 255, 239, 8
+    BACKGROUND_IMAGE: background.png
+STATS:
+  CPU:
+    PERCENTAGE:
+      INTERVAL: 2
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 40
+        Y: 80
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 40
+        FONT_COLOR: 2, 216, 243
+        BACKGROUND_IMAGE: background.png
+      GRAPH:
+        SHOW: true
+        X: 44
+        Y: 124
+        WIDTH: 101
+        HEIGHT: 13
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 2, 216, 243
+        BAR_OUTLINE: true
+        BACKGROUND_IMAGE: background.png
+    TEMPERATURE:
+      INTERVAL: 2
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 145
+        Y: 80
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 70
+        FONT_COLOR: 2, 216, 243
+        BACKGROUND_IMAGE: background.png
+    FREQUENCY:
+      INTERVAL: 2
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 331
+        Y: 80
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 40
+        FONT_COLOR: 2, 216, 243
+        BACKGROUND_IMAGE: background.png
+  GPU:
+    PERCENTAGE:
+      INTERVAL: 2
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 40
+        Y: 218
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 40
+        FONT_COLOR: 2, 216, 243
+        BACKGROUND_IMAGE: background.png
+      GRAPH:
+        SHOW: true
+        X: 44
+        Y: 262
+        WIDTH: 101
+        HEIGHT: 13
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 2, 216, 243
+        BAR_OUTLINE: true
+        BACKGROUND_IMAGE: background.png
+    TEMPERATURE:
+      INTERVAL: 2
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 145
+        Y: 218
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 70
+        FONT_COLOR: 2, 216, 243
+        BACKGROUND_IMAGE: background.png
+    FPS:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 325
+        Y: 218
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 47
+        FONT_COLOR: 2, 216, 243
+        BACKGROUND_IMAGE: background.png
+TOPLULUK:
+  baslik: Simple Cyberpunk 2077 theme + FPS meter
+  kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/367
+  begeni: 3

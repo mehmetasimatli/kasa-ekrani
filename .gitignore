@@ -141,3 +141,8 @@ screencap.png
 tmp
 
 external/LibreHardwareMonitor/LibreHardwareMonitorLib.sys
+
+# Kasa Ekrani - yerel dosyalar
+yedek/
+*.lnk
+config.orijinal.yaml

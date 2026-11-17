@@ -1,0 +1,235 @@
+# Topluluk temasi: File Converter for Themes from Data to yaml and Yaml to Data filetype
+# Kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/227
+display:
+  DISPLAY_ORIENTATION: landscape
+  DISPLAY_RGB_LED: 16, 223, 239
+  DISPLAY_SIZE: 3.5"
+static_images:
+  BACKGROUND:
+    PATH: background.png
+    X: 0
+    Y: 0
+    WIDTH: 480
+    HEIGHT: 320
+static_text:
+  CPU_MODEL:
+    TEXT: Ryzen 5700G
+    X: 181
+    Y: 12
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 16
+    FONT_COLOR: 255, 239, 8
+    BACKGROUND_IMAGE: background.png
+  NET_UP_LABEL:
+    TEXT: Up
+    X: 100
+    Y: 225
+    FONT: generale-mono/GeneraleMonoC.ttf
+    FONT_SIZE: 14
+    FONT_COLOR: 255, 255, 255
+    BACKGROUND_IMAGE: background.png
+  NET_DOWN_LABEL:
+    TEXT: Down
+    X: 350
+    Y: 225
+    FONT: generale-mono/GeneraleMonoC.ttf
+    FONT_SIZE: 14
+    FONT_COLOR: 255, 255, 255
+    BACKGROUND_IMAGE: background.png
+  DISK_USED_LABEL:
+    TEXT: Used
+    X: 426
+    Y: 125
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 14
+    FONT_COLOR: 255, 255, 255
+    BACKGROUND_IMAGE: background.png
+STATS:
+  CPU:
+    PERCENTAGE:
+      INTERVAL: 1
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 5
+        Y: 33
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 22
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+      GRAPH:
+        SHOW: true
+        X: 66
+        Y: 65
+        WIDTH: 89
+        HEIGHT: 17
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 255, 113, 13
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+    FREQUENCY:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 73
+        Y: 40
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 12
+        FONT_COLOR: 247, 138, 24
+        BACKGROUND_IMAGE: background.png
+    TEMPERATURE:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 115
+        Y: 24
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 12
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+  GPU:
+    INTERVAL: 1
+    PERCENTAGE:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 415
+        Y: 33
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 22
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+    MEMORY:
+      GRAPH:
+        SHOW: true
+        X: 322
+        Y: 65
+        WIDTH: 89
+        HEIGHT: 17
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 255, 113, 13
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 352
+        Y: 40
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 12
+        FONT_COLOR: 247, 138, 24
+        BACKGROUND_IMAGE: background.png
+    TEMPERATURE:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 315
+        Y: 24
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 12
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+  MEMORY:
+    INTERVAL: 5
+    VIRTUAL:
+      GRAPH:
+        SHOW: true
+        X: 68
+        Y: 145
+        WIDTH: 89
+        HEIGHT: 16
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 255, 113, 13
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+      USED:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 73
+        Y: 122
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 12
+        FONT_COLOR: 247, 138, 24
+        BACKGROUND_IMAGE: background.png
+      PERCENT_TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 5
+        Y: 111
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 22
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+  DISK:
+    INTERVAL: 10
+    USED:
+      GRAPH:
+        SHOW: true
+        X: 324
+        Y: 145
+        WIDTH: 89
+        HEIGHT: 16
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 255, 113, 13
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 350
+        Y: 122
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 12
+        FONT_COLOR: 247, 138, 24
+        BACKGROUND_IMAGE: background.png
+  NET:
+    INTERVAL: 1
+    ETH:
+      UPLOAD:
+        TEXT:
+          SHOW: true
+          X: 73
+          Y: 202
+          FONT: generale-mono/GeneraleMonoA.ttf
+          FONT_SIZE: 12
+          FONT_COLOR: 247, 138, 24
+          BACKGROUND_IMAGE: background.png
+      DOWNLOAD:
+        TEXT:
+          SHOW: true
+          X: 325
+          Y: 202
+          FONT: generale-mono/GeneraleMonoA.ttf
+          FONT_SIZE: 12
+          FONT_COLOR: 247, 138, 24
+          BACKGROUND_IMAGE: background.png
+  DATE:
+    INTERVAL: 1
+    DAY:
+      TEXT:
+        SHOW: true
+        X: 330
+        Y: 289
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 18
+        FONT_COLOR: 247, 138, 24
+        BACKGROUND_IMAGE: background.png
+    HOUR:
+      TEXT:
+        SHOW: true
+        X: 90
+        Y: 289
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 18
+        FONT_COLOR: 247, 138, 24
+        BACKGROUND_IMAGE: background.png
+TOPLULUK:
+  baslik: File Converter for Themes from Data to yaml and Yaml to Data filetype
+  kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/227
+  begeni: 4

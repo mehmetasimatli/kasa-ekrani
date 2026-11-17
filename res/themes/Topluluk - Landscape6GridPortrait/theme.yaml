@@ -1,0 +1,159 @@
+# Topluluk temasi: Landscape6GridPortrait (3.5'')
+# Kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/596
+author: '@mathoudebine'
+display:
+  DISPLAY_ORIENTATION: portrait
+  DISPLAY_RGB_LED: 0, 0, 255
+  DISPLAY_SIZE: 3.5"
+static_images:
+  BACKGROUND:
+    PATH: background.png
+    X: 0
+    Y: 0
+    WIDTH: 320
+    HEIGHT: 480
+static_text:
+  CPU_MODEL:
+    TEXT: CPU
+    X: 10
+    Y: 14
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 25
+    FONT_COLOR: 119, 205, 255
+    BACKGROUND_IMAGE: background.png
+  CPU_TEXT:
+    TEXT: Temp
+    X: 10
+    Y: 165
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 25
+    FONT_COLOR: 119, 205, 255
+    BACKGROUND_IMAGE: background.png
+  CPU_NAME:
+    TEXT: i3 2100
+    X: 12
+    Y: 275
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 30
+    FONT_COLOR: 249, 166, 26
+    BACKGROUND_IMAGE: background.png
+  GPU_MODEL:
+    TEXT: GPU
+    X: 260
+    Y: 15
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 25
+    FONT_COLOR: 119, 205, 255
+    BACKGROUND_IMAGE: background.png
+  GPU_NAME:
+    TEXT: GTX 650
+    X: 168
+    Y: 275
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 30
+    FONT_COLOR: 249, 166, 26
+    BACKGROUND_IMAGE: background.png
+  RAM_TEXT:
+    TEXT: RAM
+    X: 12
+    Y: 448
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 25
+    FONT_COLOR: 119, 205, 255
+    BACKGROUND_IMAGE: background.png
+  RAM_TOTAL:
+    TEXT: 4GB
+    X: 15
+    Y: 325
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 25
+    FONT_COLOR: 249, 166, 26
+    BACKGROUND_IMAGE: background.png
+  VRAM_TEXT:
+    TEXT: VRAM
+    X: 230
+    Y: 448
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 25
+    FONT_COLOR: 119, 205, 255
+    BACKGROUND_IMAGE: background.png
+  VRAM_TOTAL:
+    TEXT: 2GB
+    X: 255
+    Y: 325
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 25
+    FONT_COLOR: 249, 166, 26
+    BACKGROUND_IMAGE: background.png
+STATS:
+  CPU:
+    PERCENTAGE:
+      INTERVAL: 1
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: -17
+        Y: 65
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 55
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+    TEMPERATURE:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: -22
+        Y: 210
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 55
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+  GPU:
+    INTERVAL: 1
+    PERCENTAGE:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 178
+        Y: 65
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 55
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+    TEMPERATURE:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 143
+        Y: 210
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 55
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+    MEMORY:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 140
+        Y: 370
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 55
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+  MEMORY:
+    INTERVAL: 1
+    VIRTUAL:
+      PERCENT_TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 0
+        Y: 370
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 55
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+TOPLULUK:
+  baslik: Landscape6GridPortrait (3.5'')
+  kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/596
+  begeni: 2

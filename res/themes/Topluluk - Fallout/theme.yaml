@@ -1,0 +1,261 @@
+# Topluluk temasi: Fallout - Pip Boy (portrait) [3.5"]
+# Kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/291
+display:
+  DISPLAY_ORIENTATION: portrait
+  DISPLAY_RGB_LED: 0, 0, 0
+  DISPLAY_SIZE: 3.5"
+static_images:
+  BACKGROUND:
+    PATH: background_fo.png
+    X: 0
+    Y: 0
+    WIDTH: 320
+    HEIGHT: 480
+static_text:
+  TEXT_│_:
+    TEXT: │
+    X: 155
+    Y: 377
+    FONT: jetbrains-mono/JetBrainsMonoNL-Regular.ttf
+    FONT_SIZE: 18
+    FONT_COLOR: 7, 93, 43
+    BACKGROUND_IMAGE: background_fo.png
+  TEXT_│2_:
+    TEXT: │
+    X: 155
+    Y: 401
+    FONT: jetbrains-mono/JetBrainsMonoNL-Regular.ttf
+    FONT_SIZE: 18
+    FONT_COLOR: 7, 93, 43
+    BACKGROUND_IMAGE: background_fo.png
+  TEXT_CPU_:
+    TEXT: ──     ──
+    X: 110
+    Y: 95
+    FONT: jetbrains-mono/JetBrainsMonoNL-Regular.ttf
+    FONT_SIZE: 18
+    FONT_COLOR: 7, 93, 43
+    BACKGROUND_IMAGE: background_fo.png
+  TEXT_CPU:
+    TEXT: CPU
+    X: 138
+    Y: 87
+    FONT: jetbrains-mono/JetBrainsMonoNL-Bold.ttf
+    FONT_SIZE: 25
+    FONT_COLOR: 7, 93, 43
+    BACKGROUND_IMAGE: background_fo.png
+  TEXT_GPU_:
+    TEXT: ──     ──
+    X: 110
+    Y: 150
+    FONT: jetbrains-mono/JetBrainsMonoNL-Regular.ttf
+    FONT_SIZE: 18
+    FONT_COLOR: 7, 93, 43
+    BACKGROUND_IMAGE: background_fo.png
+  TEXT_GPU:
+    TEXT: GPU
+    X: 138
+    Y: 142
+    FONT: jetbrains-mono/JetBrainsMonoNL-Bold.ttf
+    FONT_SIZE: 25
+    FONT_COLOR: 7, 93, 43
+    BACKGROUND_IMAGE: background_fo.png
+  TEXT_RAM_FREE:
+    TEXT: RAM FREE
+    X: 0
+    Y: 380
+    FONT: geforce/GeForce-Bold.ttf
+    FONT_SIZE: 15
+    FONT_COLOR: 7, 93, 43
+    BACKGROUND_IMAGE: background_fo.png
+  TEXT_RAM_USED:
+    TEXT: RAM USED
+    X: 0
+    Y: 415
+    FONT: geforce/GeForce-Bold.ttf
+    FONT_SIZE: 15
+    FONT_COLOR: 7, 93, 43
+    BACKGROUND_IMAGE: background_fo.png
+  TEXT_RAM_LOAD:
+    TEXT: RAM LOAD
+    X: 16
+    Y: 335
+    FONT: geforce/GeForce-Bold.ttf
+    FONT_SIZE: 15
+    FONT_COLOR: 7, 93, 43
+    BACKGROUND_IMAGE: background_fo.png
+  TEXT_HDD_PERCENT:
+    TEXT: HDD USED
+    X: 227
+    Y: 335
+    FONT: geforce/GeForce-Bold.ttf
+    FONT_SIZE: 15
+    FONT_COLOR: 7, 93, 43
+    BACKGROUND_IMAGE: background_fo.png
+  TEXT_HDD_FREE:
+    TEXT: HDD FREE
+    X: 180
+    Y: 380
+    FONT: geforce/GeForce-Bold.ttf
+    FONT_SIZE: 15
+    FONT_COLOR: 7, 93, 43
+    BACKGROUND_IMAGE: background_fo.png
+  TEXT_HDD_TOTAL:
+    TEXT: HDD TOTAL
+    X: 180
+    Y: 415
+    FONT: geforce/GeForce-Bold.ttf
+    FONT_SIZE: 15
+    FONT_COLOR: 7, 93, 43
+    BACKGROUND_IMAGE: background_fo.png
+STATS:
+  CPU:
+    PERCENTAGE:
+      INTERVAL: 1
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 213
+        Y: 80
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 40
+        FONT_COLOR: 20, 240, 116
+        BACKGROUND_IMAGE: background_fo.png
+    TEMPERATURE:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 3
+        Y: 80
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 40
+        FONT_COLOR: 20, 240, 116
+        BACKGROUND_IMAGE: background_fo.png
+  GPU:
+    PERCENTAGE:
+      INTERVAL: 1
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 213
+        Y: 135
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 40
+        FONT_COLOR: 20, 240, 116
+        BACKGROUND_IMAGE: background_fo.png
+    TEMPERATURE:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 3
+        Y: 135
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 40
+        FONT_COLOR: 20, 240, 116
+        BACKGROUND_IMAGE: background_fo.png
+  MEMORY:
+    INTERVAL: 5
+    VIRTUAL:
+      RADIAL:
+        SHOW: true
+        X: 55
+        Y: 275
+        RADIUS: 50
+        WIDTH: 8
+        MIN_VALUE: 0
+        MAX_VALUE: 99
+        ANGLE_START: 90
+        ANGLE_END: 90
+        ANGLE_STEPS: 19
+        ANGLE_SEP: 5
+        CLOCKWISE: true
+        BAR_COLOR: 20, 240, 116
+        SHOW_TEXT: false
+        SHOW_UNIT: true
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 25
+        FONT_COLOR: 7, 93, 43
+        BACKGROUND_IMAGE: background_fo.png
+      FREE:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 85
+        Y: 380
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 12
+        FONT_COLOR: 20, 240, 116
+        BACKGROUND_IMAGE: background_fo.png
+      USED:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 85
+        Y: 415
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 12
+        FONT_COLOR: 20, 240, 116
+        BACKGROUND_IMAGE: background_fo.png
+      PERCENT_TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 15
+        Y: 265
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 25
+        FONT_COLOR: 7, 93, 43
+        BACKGROUND_IMAGE: background_fo.png
+  DISK:
+    INTERVAL: 10
+    USED:
+      RADIAL:
+        SHOW: true
+        X: 265
+        Y: 275
+        RADIUS: 50
+        WIDTH: 8
+        MIN_VALUE: 0
+        MAX_VALUE: 99
+        ANGLE_START: 90
+        ANGLE_END: 90
+        ANGLE_STEPS: 19
+        ANGLE_SEP: 5
+        CLOCKWISE: true
+        BAR_COLOR: 20, 240, 116
+        SHOW_TEXT: false
+        SHOW_UNIT: true
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 25
+        FONT_COLOR: 7, 93, 43
+        BACKGROUND_IMAGE: background_fo.png
+      PERCENT_TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 226
+        Y: 265
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 25
+        FONT_COLOR: 7, 93, 43
+        BACKGROUND_IMAGE: background_fo.png
+    FREE:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 260
+        Y: 380
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 12
+        FONT_COLOR: 20, 240, 116
+        BACKGROUND_IMAGE: background_fo.png
+    TOTAL:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 260
+        Y: 415
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 12
+        FONT_COLOR: 20, 240, 116
+        BACKGROUND_IMAGE: background_fo.png
+TOPLULUK:
+  baslik: Fallout - Pip Boy (portrait) [3.5"]
+  kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/291
+  begeni: 12

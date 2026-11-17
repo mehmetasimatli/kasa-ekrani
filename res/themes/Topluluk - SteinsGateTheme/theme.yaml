@@ -1,0 +1,221 @@
+# Topluluk temasi: Steins;Gate Theme (Landscape) [3.5"]
+# Kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/376
+author: '@AlexTheLugi'
+display:
+  DISPLAY_ORIENTATION: landscape
+  DISPLAY_RGB_LED: 66, 207, 239
+  DISPLAY_SIZE: 3.5"
+static_images:
+  BACKGROUND:
+    PATH: background.png
+    X: 0
+    Y: 0
+    WIDTH: 480
+    HEIGHT: 320
+static_text:
+  TEXT1:
+    TEXT: ram
+    X: 14
+    Y: 137
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 16
+    FONT_COLOR: 115, 163, 173
+    BACKGROUND_IMAGE: background.png
+  TEXT2:
+    TEXT: cpu (
+    X: 14
+    Y: 183
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 16
+    FONT_COLOR: 115, 163, 173
+    BACKGROUND_IMAGE: background.png
+  TEXT3:
+    TEXT: gpu
+    X: 14
+    Y: 227
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 16
+    FONT_COLOR: 115, 163, 173
+    BACKGROUND_IMAGE: background.png
+  TEXT4:
+    TEXT: vram
+    X: 14
+    Y: 273
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 16
+    FONT_COLOR: 115, 163, 173
+    BACKGROUND_IMAGE: background.png
+  TEXT5:
+    TEXT: )
+    X: 111
+    Y: 183
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 16
+    FONT_COLOR: 115, 163, 173
+    BACKGROUND_IMAGE: background.png
+  TEXT6:
+    TEXT: cpu temp
+    X: 59
+    Y: 89
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 7
+    FONT_COLOR: 255, 255, 255
+    BACKGROUND_IMAGE: background.png
+  TEXT7:
+    TEXT: gpu temp
+    X: 119
+    Y: 89
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 7
+    FONT_COLOR: 255, 255, 255
+    BACKGROUND_IMAGE: background.png
+STATS:
+  CPU:
+    FREQUENCY:
+      INTERVAL: 2
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 68
+        Y: 183
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 16
+        FONT_COLOR: 115, 163, 173
+        BACKGROUND_IMAGE: background.png
+    PERCENTAGE:
+      INTERVAL: 2
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 120
+        Y: 183
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 18
+        FONT_COLOR: 115, 163, 173
+        BACKGROUND_IMAGE: background.png
+      GRAPH:
+        SHOW: true
+        X: 14
+        Y: 206
+        WIDTH: 140
+        HEIGHT: 14
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 115, 163, 173
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+    TEMPERATURE:
+      INTERVAL: 2
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 44
+        Y: 98
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 18
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+  GPU:
+    INTERVAL: 2
+    TEMPERATURE:
+      INTERVAL: 2
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 103
+        Y: 98
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 18
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+    PERCENTAGE:
+      GRAPH:
+        SHOW: true
+        X: 14
+        Y: 250
+        WIDTH: 140
+        HEIGHT: 14
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 115, 163, 173
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 120
+        Y: 227
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 18
+        FONT_COLOR: 115, 163, 173
+        BACKGROUND_IMAGE: background.png
+    MEMORY:
+      GRAPH:
+        SHOW: true
+        X: 14
+        Y: 294
+        WIDTH: 140
+        HEIGHT: 14
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 115, 163, 173
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 120
+        Y: 273
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 18
+        FONT_COLOR: 115, 163, 173
+        BACKGROUND_IMAGE: background.png
+  MEMORY:
+    INTERVAL: 2
+    VIRTUAL:
+      GRAPH:
+        SHOW: true
+        X: 14
+        Y: 160
+        WIDTH: 140
+        HEIGHT: 14
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 115, 163, 173
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+      PERCENT_TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 120
+        Y: 137
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 18
+        FONT_COLOR: 115, 163, 173
+        BACKGROUND_IMAGE: background.png
+  DATE:
+    INTERVAL: 1
+    DAY:
+      TEXT:
+        FORMAT: medium
+        SHOW: true
+        X: 14
+        Y: 64
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 252, 255, 255
+        BACKGROUND_IMAGE: background.png
+    HOUR:
+      TEXT:
+        FORMAT: short
+        SHOW: true
+        X: 14
+        Y: 30
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 26
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+TOPLULUK:
+  baslik: Steins;Gate Theme (Landscape) [3.5"]
+  kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/376
+  begeni: 1

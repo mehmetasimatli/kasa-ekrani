@@ -1,0 +1,68 @@
+# Topluluk temasi: BIG Digital Temps (portrait) [3.5"]
+# Kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/296
+display:
+  DISPLAY_ORIENTATION: portrait
+  DISPLAY_RGB_LED: 0, 0, 0
+  DISPLAY_SIZE: 3.5"
+static_images:
+  BACKGROUND:
+    PATH: background_digital.png
+    X: 0
+    Y: 0
+    WIDTH: 320
+    HEIGHT: 480
+STATS:
+  CPU:
+    PERCENTAGE:
+      INTERVAL: 1
+      GRAPH:
+        SHOW: true
+        X: 105
+        Y: 218
+        WIDTH: 185
+        HEIGHT: 25
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 248, 195, 34
+        BAR_OUTLINE: true
+        BACKGROUND_IMAGE: background_digital.png
+    TEMPERATURE:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 23
+        Y: 80
+        FONT: digital/DIGITAL-7.TTF
+        FONT_SIZE: 200
+        FONT_COLOR: 248, 195, 34
+        BACKGROUND_IMAGE: background_digital.png
+  GPU:
+    PERCENTAGE:
+      INTERVAL: 1
+      GRAPH:
+        SHOW: true
+        X: 105
+        Y: 448
+        WIDTH: 185
+        HEIGHT: 25
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 20, 240, 116
+        BAR_OUTLINE: true
+        BACKGROUND_IMAGE: background_digital.png
+    TEMPERATURE:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 23
+        Y: 309
+        FONT: digital/DIGITAL-7.TTF
+        FONT_SIZE: 200
+        FONT_COLOR: 20, 240, 116
+        BACKGROUND_IMAGE: background_digital.png
+TOPLULUK:
+  baslik: BIG Digital Temps (portrait) [3.5"]
+  kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/296
+  begeni: 7

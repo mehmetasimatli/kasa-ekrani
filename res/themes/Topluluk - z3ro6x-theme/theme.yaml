@@ -1,0 +1,343 @@
+# Topluluk temasi: z3ro6x.theme (portrait) [3.5"]
+# Kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/302
+display:
+  DISPLAY_ORIENTATION: portrait
+  DISPLAY_RGB_LED: 255, 0, 0
+  DISPLAY_SIZE: 3.5"
+static_images:
+  BACKGROUND:
+    PATH: bg.png
+    X: 0
+    Y: 0
+    WIDTH: 320
+    HEIGHT: 480
+static_text:
+  TEXT_EXAMPLE:
+    TEXT: rand text
+    X: 20
+    Y: 380
+    FONT: roboto/Roboto-Bold.ttf
+    FONT_SIZE: 20
+    FONT_COLOR: 22, 0, 31
+    BACKGROUND_COLOR: 22, 0, 31
+STATS:
+  CPU:
+    PERCENTAGE:
+      INTERVAL: 1
+      TEXT:
+        SHOW: true
+        X: 51
+        Y: 64
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 16
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_COLOR: 22, 0, 31
+      GRAPH:
+        SHOW: true
+        X: 135
+        Y: 63
+        WIDTH: 110
+        HEIGHT: 14
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 255, 54, 0
+        BAR_OUTLINE: false
+        BACKGROUND_COLOR: 18, 0, 26
+    FREQUENCY:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        X: 252
+        Y: 64
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 12
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_COLOR: 22, 0, 31
+    LOAD:
+      INTERVAL: 10
+      ONE:
+        TEXT:
+          SHOW: true
+          X: 130
+          Y: 88
+          FONT: roboto/Roboto-Bold.ttf
+          FONT_SIZE: 13
+          FONT_COLOR: 200, 200, 200
+          BACKGROUND_COLOR: 22, 0, 31
+      FIVE:
+        TEXT:
+          SHOW: true
+          X: 198
+          Y: 88
+          FONT: roboto/Roboto-Bold.ttf
+          FONT_SIZE: 13
+          FONT_COLOR: 200, 200, 200
+          BACKGROUND_COLOR: 22, 0, 31
+      FIFTEEN:
+        TEXT:
+          SHOW: true
+          X: 268
+          Y: 88
+          FONT: roboto/Roboto-Bold.ttf
+          FONT_SIZE: 13
+          FONT_COLOR: 200, 200, 200
+          BACKGROUND_COLOR: 22, 0, 31
+    TEMPERATURE:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        X: 88
+        Y: 64
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 16
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_COLOR: 22, 0, 31
+  GPU:
+    INTERVAL: 1
+    PERCENTAGE:
+      GRAPH:
+        SHOW: true
+        X: 134
+        Y: 142
+        WIDTH: 166
+        HEIGHT: 12
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 255, 54, 0
+        BAR_OUTLINE: false
+        BACKGROUND_COLOR: 18, 0, 26
+      TEXT:
+        SHOW: true
+        X: 51
+        Y: 142
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 16
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_COLOR: 22, 0, 31
+    MEMORY:
+      GRAPH:
+        SHOW: true
+        X: 135
+        Y: 163
+        WIDTH: 166
+        HEIGHT: 12
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 255, 54, 0
+        BAR_OUTLINE: false
+        BACKGROUND_COLOR: 18, 0, 26
+      TEXT:
+        SHOW: true
+        X: 86
+        Y: 163
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 11
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_COLOR: 22, 0, 31
+    TEMPERATURE:
+      TEXT:
+        SHOW: true
+        X: 90
+        Y: 142
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 16
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_COLOR: 22, 0, 31
+  MEMORY:
+    INTERVAL: 5
+    SWAP:
+      GRAPH:
+        SHOW: true
+        X: 135
+        Y: 216
+        WIDTH: 166
+        HEIGHT: 12
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 255, 54, 0
+        BAR_OUTLINE: false
+        BACKGROUND_COLOR: 18, 0, 26
+    VIRTUAL:
+      GRAPH:
+        SHOW: true
+        X: 135
+        Y: 239
+        WIDTH: 166
+        HEIGHT: 12
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 255, 54, 0
+        BAR_OUTLINE: false
+        BACKGROUND_COLOR: 18, 0, 26
+      USED:
+        SHOW: true
+        X: 53
+        Y: 263
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 13
+        FONT_COLOR: 200, 200, 200
+        BACKGROUND_COLOR: 22, 0, 31
+      FREE:
+        SHOW: true
+        X: 149
+        Y: 263
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 13
+        FONT_COLOR: 200, 200, 200
+        BACKGROUND_COLOR: 22, 0, 31
+      PERCENT_TEXT:
+        SHOW: true
+        X: 267
+        Y: 263
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 13
+        FONT_COLOR: 200, 200, 200
+        BACKGROUND_COLOR: 22, 0, 31
+  DISK:
+    INTERVAL: 10
+    USED:
+      GRAPH:
+        SHOW: true
+        X: 80
+        Y: 448
+        WIDTH: 215
+        HEIGHT: 12
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 255, 54, 0
+        BAR_OUTLINE: false
+        BACKGROUND_COLOR: 18, 0, 26
+      TEXT:
+        SHOW: true
+        X: 195
+        Y: 429
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 13
+        FONT_COLOR: 200, 200, 200
+        BACKGROUND_COLOR: 22, 0, 31
+      PERCENT_TEXT:
+        SHOW: true
+        X: 50
+        Y: 449
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 13
+        FONT_COLOR: 200, 200, 200
+        BACKGROUND_COLOR: 22, 0, 31
+    TOTAL:
+      TEXT:
+        SHOW: true
+        X: 82
+        Y: 429
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 13
+        FONT_COLOR: 200, 200, 200
+        BACKGROUND_COLOR: 22, 0, 31
+    FREE:
+      TEXT:
+        SHOW: true
+        X: 268
+        Y: 429
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 13
+        FONT_COLOR: 200, 200, 200
+        BACKGROUND_COLOR: 22, 0, 31
+  NET:
+    INTERVAL: 1
+    WLO:
+      UPLOAD:
+        TEXT:
+          SHOW: false
+          X: 4
+          Y: 400
+          FONT: roboto/Roboto-Bold.ttf
+          FONT_SIZE: 23
+          FONT_COLOR: 200, 200, 200
+          BACKGROUND_COLOR: 22, 0, 31
+      UPLOADED:
+        TEXT:
+          SHOW: false
+          X: 90
+          Y: 400
+          FONT: roboto/Roboto-Bold.ttf
+          FONT_SIZE: 23
+          FONT_COLOR: 200, 200, 200
+          BACKGROUND_COLOR: 22, 0, 31
+      DOWNLOAD:
+        TEXT:
+          SHOW: false
+          X: 150
+          Y: 400
+          FONT: roboto/Roboto-Bold.ttf
+          FONT_SIZE: 23
+          FONT_COLOR: 200, 200, 200
+          BACKGROUND_COLOR: 22, 0, 31
+      DOWNLOADED:
+        TEXT:
+          SHOW: false
+          X: 180
+          Y: 400
+          FONT: roboto/Roboto-Bold.ttf
+          FONT_SIZE: 23
+          FONT_COLOR: 200, 200, 200
+          BACKGROUND_COLOR: 22, 0, 31
+    ETH:
+      UPLOAD:
+        TEXT:
+          SHOW: false
+          X: 10
+          Y: 311
+          FONT: roboto/Roboto-Bold.ttf
+          FONT_SIZE: 13
+          FONT_COLOR: 200, 200, 200
+          BACKGROUND_COLOR: 22, 0, 31
+      UPLOADED:
+        TEXT:
+          SHOW: false
+          X: 192
+          Y: 311
+          FONT: roboto/Roboto-Bold.ttf
+          FONT_SIZE: 13
+          FONT_COLOR: 200, 200, 200
+          BACKGROUND_COLOR: 22, 0, 31
+      DOWNLOAD:
+        TEXT:
+          SHOW: false
+          X: 254
+          Y: 311
+          FONT: roboto/Roboto-Bold.ttf
+          FONT_SIZE: 13
+          FONT_COLOR: 200, 200, 200
+          BACKGROUND_COLOR: 22, 0, 31
+      DOWNLOADED:
+        TEXT:
+          SHOW: false
+          X: 100
+          Y: 311
+          FONT: roboto/Roboto-Bold.ttf
+          FONT_SIZE: 13
+          FONT_COLOR: 200, 200, 200
+          BACKGROUND_COLOR: 22, 0, 31
+  DATE:
+    INTERVAL: 1
+    DAY:
+      TEXT:
+        SHOW: true
+        X: 216
+        Y: 13
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 16
+        FONT_COLOR: 200, 200, 200
+        BACKGROUND_COLOR: 22, 0, 31
+    HOUR:
+      TEXT:
+        SHOW: true
+        X: 141
+        Y: 13
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 16
+        FONT_COLOR: 200, 200, 200
+        BACKGROUND_COLOR: 22, 0, 31
+TOPLULUK:
+  baslik: z3ro6x.theme (portrait) [3.5"]
+  kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/302
+  begeni: 2

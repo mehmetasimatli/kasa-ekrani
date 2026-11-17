@@ -1,0 +1,208 @@
+# Topluluk temasi: Elite Telemetry — 10 Elite Dangerous–Inspired Themes for 3.5″ | CPU/GPU/RAM Graphs
+# Kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/1128
+author: Elite Telemetry
+display:
+  DISPLAY_SIZE: 3.5"
+  DISPLAY_ORIENTATION: landscape
+  DISPLAY_RGB_LED: 255, 152, 74
+static_images:
+  BACKGROUND:
+    PATH: background.png
+    X: 0
+    Y: 0
+    WIDTH: 480
+    HEIGHT: 320
+STATS:
+  CPU:
+    PERCENTAGE:
+      TEXT:
+        SHOW: true
+        X: 168
+        Y: 9
+        WIDTH: 59
+        HEIGHT: 22
+        FONT: roboto-mono/RobotoMono-Bold.ttf
+        FONT_SIZE: 24
+        FONT_COLOR: 255, 152, 74
+        ANCHOR: mm
+        MIN_SIZE: 0
+        SHOW_UNIT: true
+        BACKGROUND_IMAGE: background.png
+      LINE_GRAPH:
+        SHOW: true
+        X: 38
+        Y: 35
+        WIDTH: 189
+        HEIGHT: 103
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        HISTORY_SIZE: 45
+        AUTOSCALE: false
+        AXIS: false
+        LINE_COLOR: 255, 152, 74
+        LINE_WIDTH: 1
+        BACKGROUND_IMAGE: background.png
+      INTERVAL: 2
+    TEMPERATURE:
+      TEXT:
+        SHOW: true
+        X: 16
+        Y: 164
+        WIDTH: 46
+        HEIGHT: 32
+        FONT: roboto/Roboto-Black.ttf
+        FONT_SIZE: 26
+        FONT_COLOR: 255, 152, 74
+        ANCHOR: rm
+        MIN_SIZE: 0
+        SHOW_UNIT: false
+        BACKGROUND_IMAGE: background.png
+      LINE_GRAPH:
+        SHOW: true
+        X: 104
+        Y: 151
+        WIDTH: 123
+        HEIGHT: 71
+        MIN_VALUE: 30
+        MAX_VALUE: 90
+        HISTORY_SIZE: 45
+        AUTOSCALE: false
+        AXIS: false
+        LINE_COLOR: 255, 152, 74
+        LINE_WIDTH: 1
+        BACKGROUND_IMAGE: background.png
+      INTERVAL: 2
+  GPU:
+    INTERVAL: 2
+    PERCENTAGE:
+      TEXT:
+        SHOW: true
+        X: 406
+        Y: 9
+        WIDTH: 59
+        HEIGHT: 22
+        FONT: roboto-mono/RobotoMono-Bold.ttf
+        FONT_SIZE: 24
+        FONT_COLOR: 255, 181, 109
+        ANCHOR: mm
+        MIN_SIZE: 0
+        SHOW_UNIT: true
+        BACKGROUND_IMAGE: background.png
+      LINE_GRAPH:
+        SHOW: true
+        X: 276
+        Y: 35
+        WIDTH: 189
+        HEIGHT: 103
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        HISTORY_SIZE: 45
+        AUTOSCALE: false
+        AXIS: false
+        LINE_COLOR: 255, 181, 109
+        LINE_WIDTH: 1
+        BACKGROUND_IMAGE: background.png
+    TEMPERATURE:
+      TEXT:
+        SHOW: true
+        X: 254
+        Y: 164
+        WIDTH: 46
+        HEIGHT: 32
+        FONT: roboto/Roboto-Black.ttf
+        FONT_SIZE: 26
+        FONT_COLOR: 255, 181, 109
+        ANCHOR: rm
+        MIN_SIZE: 0
+        SHOW_UNIT: false
+        BACKGROUND_IMAGE: background.png
+      LINE_GRAPH:
+        SHOW: true
+        X: 342
+        Y: 151
+        WIDTH: 123
+        HEIGHT: 71
+        MIN_VALUE: 30
+        MAX_VALUE: 90
+        HISTORY_SIZE: 45
+        AUTOSCALE: false
+        AXIS: false
+        LINE_COLOR: 255, 181, 109
+        LINE_WIDTH: 1
+        BACKGROUND_IMAGE: background.png
+  MEMORY:
+    INTERVAL: 2
+    VIRTUAL:
+      LINE_GRAPH:
+        SHOW: true
+        X: 35
+        Y: 263
+        WIDTH: 192
+        HEIGHT: 44
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        HISTORY_SIZE: 45
+        AUTOSCALE: false
+        AXIS: false
+        LINE_COLOR: 255, 152, 74
+        LINE_WIDTH: 1
+        BACKGROUND_IMAGE: background.png
+      PERCENT_TEXT:
+        SHOW: true
+        X: 182
+        Y: 240
+        WIDTH: 44
+        HEIGHT: 16
+        FONT: roboto/Roboto-Black.ttf
+        FONT_SIZE: 15
+        FONT_COLOR: 255, 152, 74
+        ANCHOR: mm
+        MIN_SIZE: 0
+        SHOW_UNIT: true
+        BACKGROUND_IMAGE: background.png
+      USED:
+        SHOW: true
+        X: 42
+        Y: 239
+        WIDTH: 85
+        HEIGHT: 17
+        FONT: roboto/Roboto-Black.ttf
+        FONT_SIZE: 16
+        FONT_COLOR: 255, 152, 74
+        ANCHOR: rm
+        MIN_SIZE: 0
+        SHOW_UNIT: false
+        BACKGROUND_IMAGE: background.png
+  PING:
+    INTERVAL: 3
+    TEXT:
+      SHOW: true
+      X: 254
+      Y: 263
+      WIDTH: 90
+      HEIGHT: 28
+      FONT: roboto/Roboto-Black.ttf
+      FONT_SIZE: 23
+      FONT_COLOR: 255, 181, 109
+      ANCHOR: lm
+      MIN_SIZE: 0
+      SHOW_UNIT: true
+      BACKGROUND_IMAGE: background.png
+    LINE_GRAPH:
+      SHOW: true
+      X: 350
+      Y: 262
+      WIDTH: 113
+      HEIGHT: 41
+      MIN_VALUE: 0
+      MAX_VALUE: 100
+      HISTORY_SIZE: 45
+      AUTOSCALE: false
+      AXIS: false
+      LINE_COLOR: 255, 181, 109
+      LINE_WIDTH: 1
+      BACKGROUND_IMAGE: background.png
+TOPLULUK:
+  baslik: Elite Telemetry — 10 Elite Dangerous–Inspired Themes for 3.5″ | CPU/GPU/RAM Graphs
+  kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/1128
+  begeni: 1

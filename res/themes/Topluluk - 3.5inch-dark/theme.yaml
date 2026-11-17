@@ -1,0 +1,221 @@
+# Topluluk temasi: 3.5inch-dark improved
+# Kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/209
+display:
+  DISPLAY_ORIENTATION: portrait
+  DISPLAY_RGB_LED: 227, 62, 20
+  DISPLAY_SIZE: 3.5"
+static_images:
+  BACKGROUND:
+    PATH: background.png
+    X: 0
+    Y: 0
+    WIDTH: 320
+    HEIGHT: 480
+static_text:
+  DISK_FREE_LABEL:
+    TEXT: 'Free:'
+    X: 159
+    Y: 394
+    FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+    FONT_SIZE: 20
+    FONT_COLOR: 180, 180, 180
+    BACKGROUND_COLOR: 50, 50, 50
+  DISK_TOTAL_LABEL:
+    TEXT: /
+    X: 206
+    Y: 368
+    FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+    FONT_SIZE: 20
+    FONT_COLOR: 180, 180, 180
+    BACKGROUND_COLOR: 50, 50, 50
+STATS:
+  CPU:
+    PERCENTAGE:
+      INTERVAL: 1
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 250
+        Y: 24
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 23
+        FONT_COLOR: 180, 180, 180
+        BACKGROUND_COLOR: 50, 50, 50
+      GRAPH:
+        SHOW: true
+        X: 155
+        Y: 55
+        WIDTH: 150
+        HEIGHT: 15
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 227, 62, 20
+        BAR_OUTLINE: false
+        BACKGROUND_COLOR: 0, 0, 0
+    FREQUENCY:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 154
+        Y: 82
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 30
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_COLOR: 50, 50, 50
+    TEMPERATURE:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 154
+        Y: 24
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 23
+        FONT_COLOR: 255, 168, 0
+        BACKGROUND_COLOR: 50, 50, 50
+  GPU:
+    INTERVAL: 1
+    PERCENTAGE:
+      GRAPH:
+        SHOW: true
+        X: 155
+        Y: 175
+        WIDTH: 150
+        HEIGHT: 15
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 227, 62, 20
+        BAR_OUTLINE: false
+        BACKGROUND_COLOR: 0, 0, 0
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 250
+        Y: 146
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 23
+        FONT_COLOR: 180, 180, 180
+        BACKGROUND_COLOR: 50, 50, 50
+    MEMORY:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 204
+        Y: 201
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 23
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_COLOR: 50, 50, 50
+    TEMPERATURE:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 154
+        Y: 146
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 23
+        FONT_COLOR: 255, 168, 0
+        BACKGROUND_COLOR: 50, 50, 50
+  MEMORY:
+    INTERVAL: 5
+    VIRTUAL:
+      GRAPH:
+        SHOW: true
+        X: 155
+        Y: 270
+        WIDTH: 150
+        HEIGHT: 15
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 227, 62, 20
+        BAR_OUTLINE: false
+        BACKGROUND_COLOR: 0, 0, 0
+      USED:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 204
+        Y: 296
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 23
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_COLOR: 50, 50, 50
+      PERCENT_TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 250
+        Y: 246
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 23
+        FONT_COLOR: 180, 180, 180
+        BACKGROUND_COLOR: 50, 50, 50
+  DISK:
+    INTERVAL: 10
+    USED:
+      GRAPH:
+        SHOW: true
+        X: 155
+        Y: 345
+        WIDTH: 150
+        HEIGHT: 15
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 227, 62, 20
+        BAR_OUTLINE: false
+        BACKGROUND_COLOR: 0, 0, 0
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 135
+        Y: 370
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_COLOR: 50, 50, 50
+    TOTAL:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 216
+        Y: 370
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_COLOR: 50, 50, 50
+    FREE:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 216
+        Y: 394
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_COLOR: 50, 50, 50
+  DATE:
+    DAY:
+      INTERVAL: 60
+      TEXT:
+        SHOW: true
+        FORMAT: dd MMM, YYYY
+        X: 158
+        Y: 426
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 180, 180, 180
+        BACKGROUND_COLOR: 50, 50, 50
+    HOUR:
+      INTERVAL: 1
+      TEXT:
+        SHOW: true
+        FORMAT: hh:mm a
+        X: 158
+        Y: 448
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 24
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_COLOR: 50, 50, 50
+TOPLULUK:
+  baslik: 3.5inch-dark improved
+  kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/209
+  begeni: 7

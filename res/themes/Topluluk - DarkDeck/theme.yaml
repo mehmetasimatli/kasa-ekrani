@@ -1,0 +1,456 @@
+# Topluluk temasi: Theme for 3.5" - CPU, GPU, RAM, Net, Disk
+# Kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/1032
+author: '@sinyaweo'
+display:
+  DISPLAY_SIZE: 3.5"
+  DISPLAY_ORIENTATION: landscape
+  DISPLAY_RGB_LED: 255, 0, 0
+static_images:
+  BACKGROUND:
+    PATH: background.png
+    X: 0
+    Y: 0
+    WIDTH: 480
+    HEIGHT: 320
+static_text:
+  CPU_MAIN_TEXT:
+    TEXT: CPU
+    X: 13
+    Y: 45
+    FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+    FONT_SIZE: 28
+    FONT_COLOR: 204, 204, 204
+    BACKGROUND_IMAGE: background.png
+  CPU_PERCENT_TEXT:
+    TEXT: LOAD
+    X: 50
+    Y: 148
+    FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+    FONT_SIZE: 14
+    FONT_COLOR: 204, 204, 204
+    BACKGROUND_IMAGE: background.png
+  CPU_TEMP_TEXT:
+    TEXT: TEMP
+    X: 140
+    Y: 94
+    FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+    FONT_SIZE: 14
+    FONT_COLOR: 204, 204, 204
+    BACKGROUND_IMAGE: background.png
+  CPU_FAN_TEXT:
+    TEXT: FAN
+    X: 140
+    Y: 134
+    FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+    FONT_SIZE: 14
+    FONT_COLOR: 204, 204, 204
+    BACKGROUND_IMAGE: background.png
+  RAM_MAIN_TEXT:
+    TEXT: RAM
+    X: 248
+    Y: 45
+    FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+    FONT_SIZE: 28
+    FONT_COLOR: 204, 204, 204
+    BACKGROUND_IMAGE: background.png
+  RAM_USED_TEXT:
+    TEXT: USED
+    X: 375
+    Y: 94
+    FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+    FONT_SIZE: 14
+    FONT_COLOR: 204, 204, 204
+    BACKGROUND_IMAGE: background.png
+  GPU_MAIN_TEXT:
+    TEXT: GPU
+    X: 13
+    Y: 185
+    FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+    FONT_SIZE: 28
+    FONT_COLOR: 204, 204, 204
+    BACKGROUND_IMAGE: background.png
+  GPU_PERCENT_TEXT:
+    TEXT: LOAD
+    X: 50
+    Y: 288
+    FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+    FONT_SIZE: 14
+    FONT_COLOR: 204, 204, 204
+    BACKGROUND_IMAGE: background.png
+  GPU_TEMP_TEXT:
+    TEXT: TEMP
+    X: 140
+    Y: 194
+    FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+    FONT_SIZE: 14
+    FONT_COLOR: 204, 204, 204
+    BACKGROUND_IMAGE: background.png
+  GPU_FAN_TEXT:
+    TEXT: FAN
+    X: 140
+    Y: 234
+    FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+    FONT_SIZE: 14
+    FONT_COLOR: 204, 204, 204
+    BACKGROUND_IMAGE: background.png
+  GPU_VRAM_TEXT:
+    TEXT: VRAM
+    X: 140
+    Y: 274
+    FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+    FONT_SIZE: 14
+    FONT_COLOR: 204, 204, 204
+    BACKGROUND_IMAGE: background.png
+  NET_MAIN_TEXT:
+    TEXT: NET
+    X: 248
+    Y: 185
+    FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+    FONT_SIZE: 28
+    FONT_COLOR: 204, 204, 204
+    BACKGROUND_IMAGE: background.png
+  NET_UP_TEXT:
+    TEXT: UP
+    X: 260
+    Y: 216
+    FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+    FONT_SIZE: 14
+    FONT_COLOR: 204, 204, 204
+    BACKGROUND_IMAGE: background.png
+  NET_DOWN_TEXT:
+    TEXT: DOWN
+    X: 260
+    Y: 266
+    FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+    FONT_SIZE: 14
+    FONT_COLOR: 204, 204, 204
+    BACKGROUND_IMAGE: background.png
+  DISK_MAIN_TEXT:
+    TEXT: DISK
+    X: 366
+    Y: 185
+    FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+    FONT_SIZE: 28
+    FONT_COLOR: 204, 204, 204
+    BACKGROUND_IMAGE: background.png
+  DISK_USED_TEXT:
+    TEXT: USED
+    X: 375
+    Y: 244
+    FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+    FONT_SIZE: 14
+    FONT_COLOR: 204, 204, 204
+    BACKGROUND_IMAGE: background.png
+STATS:
+  CPU:
+    PERCENTAGE:
+      INTERVAL: 1
+      RADIAL:
+        SHOW: true
+        X: 64
+        Y: 108
+        RADIUS: 32
+        WIDTH: 8
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        ANGLE_START: 135
+        ANGLE_END: 405
+        ANGLE_STEPS: 20
+        ANGLE_SEP: 0
+        CLOCKWISE: true
+        BAR_COLOR: 247, 189, 113
+        SHOW_TEXT: true
+        SHOW_UNIT: true
+        FONT: roboto/Roboto-Regular.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 247, 189, 113
+        BACKGROUND_IMAGE: background.png
+    TEMPERATURE:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 225
+        Y: 94
+        FONT: roboto/Roboto-Regular.ttf
+        FONT_SIZE: 14
+        FONT_COLOR: 247, 189, 113
+        ALIGN: right
+        ANCHOR: rt
+        BACKGROUND_IMAGE: background.png
+      GRAPH:
+        SHOW: true
+        X: 142
+        Y: 107
+        WIDTH: 84
+        HEIGHT: 11
+        MIN_VALUE: 35
+        MAX_VALUE: 100
+        BAR_COLOR: 62, 143, 229
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+    FAN_SPEED:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 225
+        Y: 134
+        FONT: roboto/Roboto-Regular.ttf
+        FONT_SIZE: 14
+        FONT_COLOR: 247, 189, 113
+        ALIGN: right
+        ANCHOR: rt
+        BACKGROUND_IMAGE: background.png
+      GRAPH:
+        SHOW: true
+        X: 142
+        Y: 147
+        WIDTH: 84
+        HEIGHT: 11
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 62, 143, 229
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+    FREQUENCY:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 135
+        Y: 64
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 22
+        FONT_COLOR: 204, 204, 204
+        ALIGN: right
+        ANCHOR: lt
+        BACKGROUND_IMAGE: background.png
+  MEMORY:
+    INTERVAL: 5
+    VIRTUAL:
+      GRAPH:
+        SHOW: true
+        X: 377
+        Y: 107
+        WIDTH: 84
+        HEIGHT: 11
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 62, 143, 229
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+      TOTAL:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 462
+        Y: 64
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 22
+        FONT_COLOR: 204, 204, 204
+        ALIGN: right
+        ANCHOR: rt
+        BACKGROUND_IMAGE: background.png
+      USED:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 462
+        Y: 94
+        FONT: roboto/Roboto-Light.ttf
+        FONT_SIZE: 14
+        FONT_COLOR: 247, 189, 113
+        ALIGN: right
+        ANCHOR: rt
+        BACKGROUND_IMAGE: background.png
+      RADIAL:
+        SHOW: true
+        X: 299
+        Y: 108
+        RADIUS: 32
+        WIDTH: 8
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        ANGLE_START: 135
+        ANGLE_END: 405
+        ANGLE_STEPS: 1
+        ANGLE_SEP: 25
+        CLOCKWISE: true
+        BAR_COLOR: 247, 189, 113
+        SHOW_TEXT: true
+        SHOW_UNIT: true
+        FONT: roboto/Roboto-Regular.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 247, 189, 113
+        BACKGROUND_IMAGE: background.png
+  GPU:
+    INTERVAL: 1
+    PERCENTAGE:
+      RADIAL:
+        SHOW: true
+        X: 64
+        Y: 248
+        RADIUS: 32
+        WIDTH: 8
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        ANGLE_START: 135
+        ANGLE_END: 405
+        ANGLE_STEPS: 5
+        ANGLE_SEP: 0
+        CLOCKWISE: true
+        BAR_COLOR: 247, 189, 113
+        SHOW_TEXT: true
+        SHOW_UNIT: true
+        FONT: roboto/Roboto-Light.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 247, 189, 113
+        BACKGROUND_IMAGE: background.png
+    MEMORY_PERCENT:
+      GRAPH:
+        SHOW: true
+        X: 142
+        Y: 287
+        WIDTH: 84
+        HEIGHT: 11
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 62, 143, 229
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 225
+        Y: 274
+        FONT: roboto/Roboto-Regular.ttf
+        FONT_SIZE: 14
+        FONT_COLOR: 248, 177, 51
+        ALIGN: right
+        ANCHOR: rt
+        BACKGROUND_IMAGE: background.png
+    TEMPERATURE:
+      GRAPH:
+        SHOW: true
+        X: 142
+        Y: 207
+        WIDTH: 84
+        HEIGHT: 11
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 62, 143, 229
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 225
+        Y: 194
+        FONT: roboto/Roboto-Regular.ttf
+        FONT_SIZE: 14
+        FONT_COLOR: 248, 177, 51
+        ALIGN: right
+        ANCHOR: rt
+        BACKGROUND_IMAGE: background.png
+    FAN_SPEED:
+      GRAPH:
+        SHOW: true
+        X: 142
+        Y: 247
+        WIDTH: 84
+        HEIGHT: 11
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 62, 143, 229
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 225
+        Y: 234
+        FONT: roboto/Roboto-Regular.ttf
+        FONT_SIZE: 14
+        FONT_COLOR: 248, 177, 51
+        ALIGN: right
+        ANCHOR: rt
+        BACKGROUND_IMAGE: background.png
+  NET:
+    INTERVAL: 1
+    ETH:
+      UPLOAD:
+        TEXT:
+          SHOW: true
+          X: 339
+          Y: 238
+          FONT: roboto-mono/RobotoMono-Regular.ttf
+          FONT_SIZE: 12
+          FONT_COLOR: 255, 255, 255
+          ALIGN: right
+          ANCHOR: rt
+          BACKGROUND_IMAGE: background.png
+      DOWNLOAD:
+        TEXT:
+          SHOW: true
+          X: 339
+          Y: 288
+          FONT: roboto-mono/RobotoMono-Regular.ttf
+          FONT_SIZE: 12
+          FONT_COLOR: 255, 255, 255
+          ALIGN: right
+          ANCHOR: rt
+          BACKGROUND_IMAGE: background.png
+  DISK:
+    INTERVAL: 10
+    USED:
+      GRAPH:
+        SHOW: true
+        X: 375
+        Y: 257
+        WIDTH: 84
+        HEIGHT: 11
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 62, 143, 229
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 459
+        Y: 244
+        FONT: roboto/Roboto-Regular.ttf
+        FONT_SIZE: 14
+        FONT_COLOR: 248, 177, 51
+        ALIGN: right
+        ANCHOR: rt
+        BACKGROUND_IMAGE: background.png
+    TOTAL:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 462
+        Y: 284
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 22
+        FONT_COLOR: 204, 204, 204
+        ALIGN: right
+        ANCHOR: rt
+        BACKGROUND_IMAGE: background.png
+  DATE:
+    INTERVAL: 1
+    DAY:
+      TEXT:
+        SHOW: true
+        X: 366
+        Y: 14
+        WIDTH: 100
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 16
+        FONT_COLOR: 204, 204, 204
+        ALIGN: right
+        ANCHOR: rt
+        BACKGROUND_IMAGE: background.png
+TOPLULUK:
+  baslik: Theme for 3.5" - CPU, GPU, RAM, Net, Disk
+  kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/1032
+  begeni: 2

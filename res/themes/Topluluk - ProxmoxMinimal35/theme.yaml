@@ -1,0 +1,239 @@
+# Topluluk temasi: Proxmox server display landscape 3.5 inch
+# Kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/966
+author: '@napobear'
+display:
+  DISPLAY_SIZE: 3.5"
+  DISPLAY_ORIENTATION: landscape
+  DISPLAY_RGB_LED: 255, 0, 0
+static_images:
+  BACKGROUND:
+    PATH: background.png
+    X: 0
+    Y: 0
+    WIDTH: 480
+    HEIGHT: 320
+STATS:
+  CPU:
+    PERCENTAGE:
+      INTERVAL: 1
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 86
+        Y: 56
+        FONT: roboto-mono/RobotoMono-Bold.ttf
+        FONT_SIZE: 12
+        FONT_COLOR: 250, 250, 250
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+      GRAPH:
+        SHOW: true
+        X: 22
+        Y: 72
+        WIDTH: 192
+        HEIGHT: 7
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 229, 228, 226
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+      LINE_GRAPH:
+        SHOW: true
+        X: 24
+        Y: 89
+        WIDTH: 186
+        HEIGHT: 60
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        HISTORY_SIZE: 50
+        AUTOSCALE: false
+        LINE_COLOR: 229, 228, 226
+        LINE_WIDTH: 1
+        AXIS: true
+        AXIS_COLOR: 255, 255, 50
+        AXIS_FONT: roboto/Roboto-Black.ttf
+        AXIS_FONT_SIZE: 10
+        BACKGROUND_IMAGE: background.png
+    TEMPERATURE:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 86
+        Y: 161
+        FONT: roboto-mono/RobotoMono-Bold.ttf
+        FONT_SIZE: 12
+        FONT_COLOR: 250, 250, 250
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+      GRAPH:
+        SHOW: true
+        X: 22
+        Y: 177
+        WIDTH: 192
+        HEIGHT: 7
+        MIN_VALUE: 0
+        MAX_VALUE: 120
+        BAR_COLOR: 200, 200, 200
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+    FAN_SPEED:
+      INTERVAL: 5
+      TEXT:
+        SHOW: false
+        SHOW_UNIT: true
+        X: 86
+        Y: 191
+        FONT: roboto-mono/RobotoMono-Bold.ttf
+        FONT_SIZE: 12
+        FONT_COLOR: 250, 250, 250
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+      GRAPH:
+        SHOW: false
+        X: 22
+        Y: 207
+        WIDTH: 192
+        HEIGHT: 7
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 200, 200, 200
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+  MEMORY:
+    INTERVAL: 5
+    VIRTUAL:
+      GRAPH:
+        SHOW: true
+        X: 22
+        Y: 278
+        WIDTH: 192
+        HEIGHT: 7
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 229, 228, 226
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+      TOTAL:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 56
+        Y: 262
+        FONT: roboto-mono/RobotoMono-Bold.ttf
+        FONT_SIZE: 12
+        FONT_COLOR: 229, 228, 226
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+      USED:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 56
+        Y: 293
+        FONT: roboto-mono/RobotoMono-Bold.ttf
+        FONT_SIZE: 12
+        FONT_COLOR: 229, 228, 226
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+      FREE:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 164
+        Y: 293
+        FONT: roboto-mono/RobotoMono-Bold.ttf
+        FONT_SIZE: 12
+        FONT_COLOR: 229, 228, 226
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+      PERCENT_TEXT:
+        SHOW: false
+        SHOW_UNIT: false
+        X: 250
+        Y: 240
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 23
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left
+        ANCHOR: lt
+  NET:
+    INTERVAL: 1
+    ETH:
+      DOWNLOAD:
+        LINE_GRAPH:
+          SHOW: true
+          X: 274
+          Y: 74
+          WIDTH: 86
+          HEIGHT: 61
+          MIN_VALUE: 0
+          MAX_VALUE: 10000000
+          HISTORY_SIZE: 50
+          AUTOSCALE: true
+          LINE_COLOR: 229, 228, 226
+          LINE_WIDTH: 1
+          AXIS: true
+          AXIS_COLOR: 255, 255, 50
+          AXIS_FONT: roboto/Roboto-Black.ttf
+          AXIS_FONT_SIZE: 10
+          BACKGROUND_IMAGE: background.png
+        TEXT:
+          SHOW: true
+          X: 274
+          Y: 145
+          FONT: roboto-mono/RobotoMono-Bold.ttf
+          FONT_SIZE: 14
+          FONT_COLOR: 229, 228, 226
+          BACKGROUND_IMAGE: background.png
+          ALIGN: center
+          ANCHOR: lt
+      UPLOAD:
+        LINE_GRAPH:
+          SHOW: true
+          X: 374
+          Y: 74
+          WIDTH: 86
+          HEIGHT: 61
+          MIN_VALUE: 0
+          MAX_VALUE: 3000000
+          HISTORY_SIZE: 50
+          AUTOSCALE: true
+          LINE_COLOR: 229, 228, 226
+          LINE_WIDTH: 1
+          AXIS: true
+          AXIS_COLOR: 255, 255, 50
+          AXIS_FONT: roboto/Roboto-Black.ttf
+          AXIS_FONT_SIZE: 10
+          BACKGROUND_IMAGE: background.png
+        TEXT:
+          SHOW: true
+          X: 374
+          Y: 145
+          FONT: roboto-mono/RobotoMono-Bold.ttf
+          FONT_SIZE: 14
+          FONT_COLOR: 229, 228, 226
+          BACKGROUND_IMAGE: background.png
+          ALIGN: left
+          ANCHOR: lt
+  UPTIME:
+    INTERVAL: 1
+    FORMATTED:
+      TEXT:
+        SHOW: true
+        X: 286
+        Y: 200
+        FONT: roboto-mono/RobotoMono-Bold.ttf
+        FONT_SIZE: 18
+        FONT_COLOR: 229, 228, 226
+        BACKGROUND_IMAGE: background.png
+        ALIGN: center
+        ANCHOR: lt
+TOPLULUK:
+  baslik: Proxmox server display landscape 3.5 inch
+  kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/966
+  begeni: 1

@@ -1,0 +1,225 @@
+# Topluluk temasi: asuka theme 3.5
+# Kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/555
+author: '@gigi698'
+display:
+  DISPLAY_SIZE: 3.5"
+  DISPLAY_ORIENTATION: landscape
+  DISPLAY_RGB_LED: 255, 0, 0
+static_images:
+  BACKGROUND:
+    PATH: background.png
+    X: 0
+    Y: 0
+    WIDTH: 480
+    HEIGHT: 320
+static_text:
+  CPU_MODEL:
+    TEXT: R5 7600
+    X: 126
+    Y: 28
+    FONT: roboto-mono/RobotoMono-Bold.ttf
+    FONT_SIZE: 20
+    FONT_COLOR: 248, 177, 51
+    BACKGROUND_IMAGE: background.png
+  GPU_MODEL:
+    TEXT: RX 7800XT
+    X: 115
+    Y: 147
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 20
+    FONT_COLOR: 248, 177, 51
+    BACKGROUND_IMAGE: background.png
+STATS:
+  CPU:
+    PERCENTAGE:
+      INTERVAL: 1
+      RADIAL:
+        SHOW: true
+        X: 227
+        Y: 97
+        RADIUS: 30
+        WIDTH: 10
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        ANGLE_START: 60
+        ANGLE_END: 420
+        ANGLE_STEPS: 20
+        ANGLE_SEP: 0
+        CLOCKWISE: true
+        BAR_COLOR: 124, 252, 0
+        SHOW_TEXT: true
+        SHOW_UNIT: true
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 124, 252, 0
+        BACKGROUND_IMAGE: background.png
+    TEMPERATURE:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 57
+        Y: 75
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 23
+        FONT_COLOR: 124, 252, 0
+        BACKGROUND_IMAGE: background.png
+    FREQUENCY:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 63
+        Y: 108
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 124, 252, 0
+        BACKGROUND_IMAGE: background.png
+  MEMORY:
+    INTERVAL: 5
+    VIRTUAL:
+      RADIAL:
+        SHOW: true
+        X: 250
+        Y: 260
+        RADIUS: 35
+        WIDTH: 10
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        ANGLE_START: 20
+        ANGLE_END: 20
+        ANGLE_STEPS: 1
+        ANGLE_SEP: 25
+        CLOCKWISE: true
+        BAR_COLOR: 124, 252, 0
+        SHOW_TEXT: true
+        SHOW_UNIT: true
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 15
+        FONT_COLOR: 124, 252, 0
+        BACKGROUND_COLOR: 248, 177, 51
+        BACKGROUND_IMAGE: background.png
+  GPU:
+    INTERVAL: 1
+    PERCENTAGE:
+      RADIAL:
+        SHOW: true
+        X: 168
+        Y: 203
+        RADIUS: 30
+        WIDTH: 10
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        ANGLE_START: 110
+        ANGLE_END: 110
+        ANGLE_STEPS: 5
+        ANGLE_SEP: 0
+        CLOCKWISE: true
+        BAR_COLOR: 124, 252, 0
+        SHOW_TEXT: true
+        SHOW_UNIT: true
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 124, 252, 0
+        BACKGROUND_IMAGE: background.png
+    MEMORY_PERCENT:
+      GRAPH:
+        SHOW: false
+        X: 63
+        Y: 48
+        WIDTH: 102
+        HEIGHT: 9
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 255, 0, 0
+        BAR_OUTLINE: false
+        BACKGROUND_IMAGE: background.png
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 57
+        Y: 218
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 23
+        FONT_COLOR: 124, 252, 0
+        BACKGROUND_IMAGE: background.png
+    TEMPERATURE:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 57
+        Y: 187
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 23
+        FONT_COLOR: 124, 252, 0
+        BACKGROUND_IMAGE: background.png
+    FAN_SPEED:
+      RADIAL:
+        SHOW: false
+        X: 233
+        Y: 68
+        RADIUS: 31
+        WIDTH: 13
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        ANGLE_START: 320
+        ANGLE_END: 320
+        ANGLE_STEPS: 20
+        ANGLE_SEP: 0
+        CLOCKWISE: false
+        BAR_COLOR: 200, 100, 50
+        SHOW_TEXT: true
+        SHOW_UNIT: true
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 15
+        FONT_COLOR: 248, 177, 51
+        BACKGROUND_IMAGE: background.png
+    FPS:
+      TEXT:
+        SHOW: false
+        SHOW_UNIT: true
+        X: 290
+        Y: 298
+        MIN_SIZE: 4
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 124, 252, 0
+        BACKGROUND_IMAGE: background.png
+      LINE_GRAPH:
+        SHOW: false
+        X: 180
+        Y: 220
+        WIDTH: 133
+        HEIGHT: 82
+        MIN_VALUE: 0
+        MAX_VALUE: 144
+        HISTORY_SIZE: 100
+        AUTOSCALE: true
+        LINE_COLOR: 255, 255, 255
+        AXIS: true
+        BACKGROUND_IMAGE: background.png
+  NET:
+    INTERVAL: 1
+    ETH:
+      UPLOAD:
+        TEXT:
+          SHOW: true
+          X: 151
+          Y: 272
+          FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+          FONT_SIZE: 10
+          FONT_COLOR: 124, 252, 0
+          BACKGROUND_IMAGE: background.png
+      DOWNLOAD:
+        TEXT:
+          SHOW: true
+          X: 151
+          Y: 292
+          FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+          FONT_SIZE: 10
+          FONT_COLOR: 124, 252, 0
+          BACKGROUND_IMAGE: background.png
+TOPLULUK:
+  baslik: asuka theme 3.5
+  kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/555
+  begeni: 8

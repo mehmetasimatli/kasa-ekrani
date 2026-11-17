@@ -1,0 +1,229 @@
+# Topluluk temasi: Material Dark Full (portrait) [3.5"]
+# Kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/284
+display:
+  DISPLAY_ORIENTATION: landscape
+  DISPLAY_RGB_LED: 255, 255, 0
+  DISPLAY_SIZE: 3.5"
+static_images:
+  BACKGROUND:
+    PATH: background.png
+    X: 0
+    Y: 0
+    WIDTH: 480
+    HEIGHT: 320
+static_text:
+  CPU_MODEL:
+    TEXT: CPU LOAD
+    X: 12
+    Y: 30
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 25
+    FONT_COLOR: 255, 100, 100
+    BACKGROUND_IMAGE: background.png
+  GPU_MODEL:
+    TEXT: GPU LOAD
+    X: 12
+    Y: 185
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 25
+    FONT_COLOR: 255, 100, 100
+    BACKGROUND_IMAGE: background.png
+  RAM_MODEL:
+    TEXT: RAM LOAD
+    X: 333
+    Y: 30
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 25
+    FONT_COLOR: 255, 100, 100
+    BACKGROUND_IMAGE: background.png
+  CPU_TEXT:
+    TEXT: CPU TEMP
+    X: 175
+    Y: 30
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 25
+    FONT_COLOR: 255, 100, 100
+    BACKGROUND_IMAGE: background.png
+  CPU_FREQ:
+    TEXT: CPU
+    X: 350
+    Y: 200
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 10
+    FONT_COLOR: 255, 239, 8
+    BACKGROUND_IMAGE: background.png
+  GPU_TEXT:
+    TEXT: GPU TEMP
+    X: 170
+    Y: 185
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 25
+    FONT_COLOR: 255, 100, 100
+    BACKGROUND_IMAGE: background.png
+  GPU_FREQ:
+    TEXT: gpu
+    X: 350
+    Y: 220
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 10
+    FONT_COLOR: 255, 239, 8
+    BACKGROUND_IMAGE: background.png
+  MEM_USED:
+    TEXT: USED
+    X: 350
+    Y: 240
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 10
+    FONT_COLOR: 255, 239, 8
+    BACKGROUND_IMAGE: background.png
+  MEM_FREE:
+    TEXT: FREE
+    X: 350
+    Y: 260
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 10
+    FONT_COLOR: 255, 239, 8
+    BACKGROUND_IMAGE: background.png
+  MISC_TEXT:
+    TEXT: Misc
+    X: 388
+    Y: 180
+    FONT: generale-mono/GeneraleMonoA.ttf
+    FONT_SIZE: 10
+    FONT_COLOR: 255, 239, 8
+    BACKGROUND_IMAGE: background.png
+STATS:
+  CPU:
+    PERCENTAGE:
+      INTERVAL: 1
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 20
+        Y: 70
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 40
+        FONT_COLOR: 2, 216, 243
+        BACKGROUND_IMAGE: background.png
+      GRAPH:
+        SHOW: true
+        X: 20
+        Y: 124
+        WIDTH: 120
+        HEIGHT: 13
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 50, 205, 50
+        BAR_OUTLINE: true
+        BACKGROUND_IMAGE: background.png
+    TEMPERATURE:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 160
+        Y: 70
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 40
+        FONT_COLOR: 2, 216, 243
+        BACKGROUND_IMAGE: background.png
+    FREQUENCY:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 398
+        Y: 200
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 10
+        FONT_COLOR: 2, 216, 243
+        BACKGROUND_IMAGE: background.png
+  GPU:
+    PERCENTAGE:
+      INTERVAL: 1
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 20
+        Y: 228
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 40
+        FONT_COLOR: 2, 216, 243
+        BACKGROUND_IMAGE: background.png
+      GRAPH:
+        SHOW: true
+        X: 20
+        Y: 285
+        WIDTH: 120
+        HEIGHT: 13
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 50, 205, 50
+        BAR_OUTLINE: true
+        BACKGROUND_IMAGE: background.png
+    TEMPERATURE:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 160
+        Y: 228
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 40
+        FONT_COLOR: 2, 216, 243
+        BACKGROUND_IMAGE: background.png
+    MEMORY:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 405
+        Y: 220
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 10
+        FONT_COLOR: 2, 216, 243
+        BACKGROUND_IMAGE: background.png
+  MEMORY:
+    INTERVAL: 2
+    VIRTUAL:
+      PERCENT_TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 340
+        Y: 70
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 40
+        FONT_COLOR: 2, 216, 243
+        BACKGROUND_IMAGE: background.png
+      GRAPH:
+        SHOW: true
+        X: 340
+        Y: 124
+        WIDTH: 120
+        HEIGHT: 13
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 50, 205, 50
+        BAR_OUTLINE: true
+        BACKGROUND_IMAGE: background.png
+      USED:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 405
+        Y: 240
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 10
+        FONT_COLOR: 2, 216, 243
+        BACKGROUND_IMAGE: background.png
+      FREE:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 405
+        Y: 260
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 10
+        FONT_COLOR: 255, 239, 8
+        BACKGROUND_IMAGE: background.png
+TOPLULUK:
+  baslik: Material Dark Full (portrait) [3.5"]
+  kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/284
+  begeni: 7

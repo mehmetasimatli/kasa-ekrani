@@ -1,0 +1,174 @@
+# Topluluk temasi: Raspberry Pi Theme  3.5" Landscape
+# Kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/353
+author: MarkO
+display:
+  DISPLAY_ORIENTATION: landscape
+  DISPLAY_RGB_LED: 61, 184, 225
+  DISPLAY_SIZE: 3.5"
+static_images:
+  BACKGROUND:
+    PATH: background.png
+    X: 0
+    Y: 0
+    WIDTH: 480
+    HEIGHT: 320
+static_text:
+  CPU_TEXT_LABEL:
+    TEXT: CPU
+    X: 80
+    Y: 40
+    FONT: roboto-mono/RobotoMono-Bold.ttf
+    FONT_SIZE: 18
+    FONT_COLOR: 200, 200, 200
+    BACKGROUND_IMAGE: background.png
+  MEMORY_TEXT_LABEL:
+    TEXT: MEMORY
+    X: 210
+    Y: 40
+    FONT: roboto-mono/RobotoMono-Bold.ttf
+    FONT_SIZE: 18
+    FONT_COLOR: 200, 200, 200
+    BACKGROUND_IMAGE: background.png
+  DISK_TEXT_LABEL:
+    TEXT: DISK
+    X: 368
+    Y: 40
+    FONT: roboto-mono/RobotoMono-Bold.ttf
+    FONT_SIZE: 18
+    FONT_COLOR: 200, 200, 200
+    BACKGROUND_IMAGE: background.png
+STATS:
+  DATE:
+    INTERVAL: 1
+    HOUR:
+      TEXT:
+        SHOW: true
+        X: 180
+        Y: 6
+        FONT: roboto-mono/RobotoMono-Bold.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 200, 200, 200
+        BACKGROUND_IMAGE: background.png
+  CPU:
+    PERCENTAGE:
+      INTERVAL: 1
+      RADIAL:
+        SHOW: true
+        X: 94
+        Y: 110
+        RADIUS: 46
+        WIDTH: 13
+        MIN_VALUE: 0
+        MAX_VALUE: 99
+        ANGLE_START: 150
+        ANGLE_END: 30
+        ANGLE_STEPS: 25
+        ANGLE_SEP: 5
+        CLOCKWISE: true
+        BAR_COLOR: 250, 138, 24
+        SHOW_TEXT: true
+        SHOW_UNIT: true
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 22
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+    FREQUENCY:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 46
+        Y: 156
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 18
+        FONT_COLOR: 250, 138, 24
+        BACKGROUND_IMAGE: background.png
+    TEMPERATURE:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 58
+        Y: 178
+        FONT: generale-mono/GeneraleMonoC.ttf
+        FONT_SIZE: 18
+        FONT_COLOR: 200, 200, 200
+        BACKGROUND_IMAGE: background.png
+  MEMORY:
+    INTERVAL: 3
+    VIRTUAL:
+      RADIAL:
+        SHOW: true
+        X: 240
+        Y: 110
+        RADIUS: 46
+        WIDTH: 13
+        MIN_VALUE: 0
+        MAX_VALUE: 99
+        ANGLE_START: 150
+        ANGLE_END: 30
+        ANGLE_STEPS: 25
+        ANGLE_SEP: 5
+        CLOCKWISE: true
+        BAR_COLOR: 250, 138, 24
+        SHOW_TEXT: true
+        SHOW_UNIT: true
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 22
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+      USED:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 200
+        Y: 156
+        FONT: generale-mono/GeneraleMonoC.ttf
+        FONT_SIZE: 18
+        FONT_COLOR: 250, 138, 24
+        BACKGROUND_IMAGE: background.png
+  DISK:
+    INTERVAL: 8
+    USED:
+      RADIAL:
+        SHOW: true
+        X: 386
+        Y: 110
+        RADIUS: 46
+        WIDTH: 13
+        MIN_VALUE: 0
+        MAX_VALUE: 99
+        ANGLE_START: 150
+        ANGLE_END: 30
+        ANGLE_STEPS: 25
+        ANGLE_SEP: 5
+        CLOCKWISE: true
+        BAR_COLOR: 250, 138, 24
+        SHOW_TEXT: true
+        SHOW_UNIT: true
+        FONT: generale-mono/GeneraleMonoA.ttf
+        FONT_SIZE: 22
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_IMAGE: background.png
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 338
+        Y: 156
+        FONT: generale-mono/GeneraleMonoC.ttf
+        FONT_SIZE: 18
+        FONT_COLOR: 250, 138, 24
+        BACKGROUND_IMAGE: background.png
+    TOTAL:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 338
+        Y: 178
+        FONT: generale-mono/GeneraleMonoC.ttf
+        FONT_SIZE: 18
+        FONT_COLOR: 200, 200, 200
+        BACKGROUND_IMAGE: background.png
+TOPLULUK:
+  baslik: Raspberry Pi Theme  3.5" Landscape
+  kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/353
+  begeni: 4

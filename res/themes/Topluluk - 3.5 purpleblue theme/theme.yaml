@@ -1,0 +1,172 @@
+# Topluluk temasi: 3.5" purple/blue theme
+# Kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/1077
+author: Ballbreaker
+display:
+  DISPLAY_SIZE: 3.5"
+  DISPLAY_ORIENTATION: landscape
+  DISPLAY_RGB_LED: 60, 60, 60
+static_images: {}
+STATS:
+  CPU:
+    TEMPERATURE:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 100
+        Y: 30
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 28
+        FONT_COLOR: 220, 220, 220
+        BACKGROUND_COLOR: 0, 0, 0
+    PERCENTAGE:
+      INTERVAL: 1
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 28
+        Y: 33
+        FONT: roboto-mono/RobotoMono-Bold.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 255, 255, 255
+        ALIGN: left
+        ANCHOR: lt
+        BACKGROUND_COLOR: 0, 0, 0
+    FREQUENCY:
+      INTERVAL: 1
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 330
+        Y: 15
+        WIDTH: 120
+        HEIGHT: 26
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 24
+        FONT_COLOR: 220, 220, 220
+        ALIGN: left
+        ANCHOR: lt
+        BACKGROUND_COLOR: 0, 0, 0
+    FAN_SPEED:
+      INTERVAL: 5
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 370
+        Y: 270
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 24
+        FONT_COLOR: 200, 200, 200
+        BACKGROUND_COLOR: 0, 0, 0
+  MEMORY:
+    INTERVAL: 5
+    VIRTUAL:
+      PERCENT_TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 394
+        Y: 122
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 28
+        FONT_COLOR: 200, 200, 200
+        BACKGROUND_COLOR: 0, 0, 0
+      USED:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 340
+        Y: 202
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 22
+        FONT_COLOR: 200, 200, 200
+        BACKGROUND_COLOR: 0, 0, 0
+  GPU:
+    INTERVAL: 1
+    PERCENTAGE:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 75
+        Y: 200
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 220, 220, 220
+        BACKGROUND_COLOR: 0, 0, 0
+    MEMORY_PERCENT:
+      TEXT:
+        SHOW: false
+        SHOW_UNIT: false
+        X: 35
+        Y: 165
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 220, 220, 220
+        BACKGROUND_COLOR: 0, 0, 0
+    MEMORY:
+      INTERVAL: 1
+      GRAPH:
+        SHOW: false
+        X: 35
+        Y: 165
+        WIDTH: 150
+        HEIGHT: 15
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 105, 105, 105
+        BACKGROUND_COLOR: 0, 0, 0
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: true
+        X: 25
+        Y: 165
+        FONT: roboto-mono/RobotoMono-Bold.ttf
+        FONT_SIZE: 15
+        FONT_COLOR: 220, 220, 220
+        BACKGROUND_COLOR: 0, 0, 0
+    TEMPERATURE:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 152
+        Y: 128
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 28
+        FONT_COLOR: 220, 220, 220
+        BACKGROUND_COLOR: 0, 0, 0
+    FAN_SPEED:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 25
+        Y: 130
+        FONT: roboto/Roboto-Bold.ttf
+        FONT_SIZE: 18
+        FONT_COLOR: 200, 200, 200
+        BACKGROUND_COLOR: 0, 0, 0
+    FPS:
+      TEXT:
+        SHOW: true
+        SHOW_UNIT: false
+        X: 184
+        Y: 266
+        MIN_SIZE: 4
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 38
+        FONT_COLOR: 235, 235, 235
+        BACKGROUND_COLOR: 0, 0, 0
+      LINE_GRAPH:
+        SHOW: false
+        X: 180
+        Y: 220
+        WIDTH: 133
+        HEIGHT: 82
+        MIN_VALUE: 0
+        MAX_VALUE: 144
+        HISTORY_SIZE: 100
+        AUTOSCALE: true
+        LINE_COLOR: 235, 235, 235
+        AXIS: true
+        BACKGROUND_COLOR: 0, 0, 0
+TOPLULUK:
+  baslik: 3.5" purple/blue theme
+  kaynak: https://github.com/mathoudebine/turing-smart-screen-python/discussions/1077
+  begeni: 4
